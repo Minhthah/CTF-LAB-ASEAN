@@ -1,0 +1,23 @@
+Signature-Version: 1.0
+Created-By: 25.0.5 (Debian)
+SHA-384-Digest-Manifest: RKo/O03vbEwG3ciNYVvpa3FRZjKqCwWizJwxeXeU/UJXQzP
+ mnaFyGv6bAozdg2mu
+SHA-384-Digest-Manifest-Main-Attributes: h/hMh7yPNbHVnkosFXrVHse2r2+oPRn
+ X8yTIfyROHmgGTsxjpCOQjASGx74H3rLz
+
+Name: AndroidManifest.xml
+SHA-384-Digest: G4zXwH07CUPp9BW/rIoJR4R4bnnj84ajpR4cVJC+7p51hIwYWUXKDORH
+ UaqT5454
+
+Name: assets/vault.enc
+SHA-384-Digest: H2rucpNmzkTJJxMvmS0jn5hbZPG9VSZOv5N5Dz3UBGm0je51UbQyPUdN
+ G72o5LGl
+
+Name: resources.arsc
+SHA-384-Digest: +lhNy7hMqfjUnVJezS5qMzDGMW6RMRpddlMBVndKhoWpiK5Ab14ltFJB
+ GiG0FC6G
+
+Name: classes.dex
+SHA-384-Digest: cEsoNhTtJjl7q5LA1dprg/damt/9U8acx5H8sbM7G/72vPhZFx9JYu9C
+ LWSLtZyS
+

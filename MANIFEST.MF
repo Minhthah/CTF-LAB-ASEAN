@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Created-By: 25.0.5 (Debian)
+
+Name: AndroidManifest.xml
+SHA-384-Digest: 1ontWqVcRkQ0pGLrwHVwUMrljKFdqbK6133tHcm5bLsTQmqHGZosJA8F
+ XQru959F
+
+Name: assets/vault.enc
+SHA-384-Digest: tLv7tS2ZmlpQ4fmZg5BTA3j7964pSUVpTZwgkf2orLAegcJVAk7S3om8
+ +Ahof5x9
+
+Name: resources.arsc
+SHA-384-Digest: mbpsf8Si532W145PhvLDIc2FFmgOaBA6HYFl5VyKIItRbHbutoQsBUTz
+ ZtNi2Hmi
+
+Name: classes.dex
+SHA-384-Digest: Agy/f9oQEWj1GZH9JWik6CxchJc5Ie/FP5H+Q56V6WsIn9hmPW8iJ191
+ dvGhwJLn
+

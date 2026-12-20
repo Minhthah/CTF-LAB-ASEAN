@@ -1,0 +1,27 @@
+================================================================================
+INCIDENT RESPONSE TRIAGE BRIEFING: WIN-SEC-OPS-04
+Ticket ID: IR-2026-1110-8841
+Severity: High
+Target Host: WIN-SEC-OPS-04 (Engineering Jump Host)
+Artifacts Acquired: Master File Table ($MFT), Transaction Log ($LogFile),
+                    System & Security Event Logs, Execution Prefetch
+================================================================================
+
+INCIDENT SUMMARY:
+During threat hunting, Endpoint Detection and Response (EDR) flagged anomalous
+execution telemetry originating from administrative jump host WIN-SEC-OPS-04.
+Network sensors simultaneously observed intermittent outbound beaconing to an
+internal command-and-control channel.
+
+Initial tier-1 responders reported no active rogue processes or obvious
+malware persistence on the system.
+
+Your objective as the senior digital forensics investigator is to:
+1. Reconstruct the attacker's execution timeline and entry point using the
+   provided triage package (Event logs, Prefetch, and low-level filesystem).
+2. Uncover the adversary's stealth persistence / staging mechanism.
+3. Carve the concealed staging payload and extract the incident flag.
+
+FLAG FORMAT:
+AJCCBC{LeetCode-md5}
+================================================================================

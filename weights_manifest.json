@@ -1,0 +1,13 @@
+{
+  "project": "CHIMERA-PRIME",
+  "version": "4.2.0-rc1",
+  "model_type": "deep_reasoning_foundation",
+  "quantization": "fp16",
+  "tensors": [
+    {"name": "transformer.encoder.layer_0.attention.q_proj.weight", "shape": [4096, 4096], "dtype": "float16"},
+    {"name": "transformer.encoder.layer_0.attention.k_proj.weight", "shape": [4096, 4096], "dtype": "float16"},
+    {"name": "transformer.encoder.layer_0.attention.v_proj.weight", "shape": [4096, 4096], "dtype": "float16"},
+    {"name": "transformer.encoder.layer_0.attention.out_proj.weight", "shape": [4096, 4096], "dtype": "float16"}
+  ],
+  "authorization_signature": "SIG_ED25519_99ae7c1b48d210084f72ea11bc023"
+}

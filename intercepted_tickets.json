@@ -1,0 +1,16 @@
+{
+  "nonce": "7e05f72a42592d7b6d61736a",
+  "ticket1": {
+    "description": "Routine diagnostic broadcast",
+    "plaintext": "{\"action\":\"health_check\",\"service\":\"telemetry\",\"status\":\"active\"}",
+    "ciphertext": "9ab86c2cc7648eadb2774098140eee410ab74db17265374e5431e1e28bece717319ee58ac629e6c47ae2db44678e2152e6a667a8f12ac9962a460110bcc9687627",
+    "tag": "2598e2486a7035a004b075f7d8f692ab"
+  },
+  "ticket2": {
+    "description": "Cluster synchronization broadcast",
+    "plaintext": "{\"action\":\"cluster_sync\",\"service\":\"directory\",\"status\":\"online\"}",
+    "ciphertext": "9ab86c2cc7648eadb27740931d1af141079a71aa6e683f4e5431e1e28bece717319ee58ad625f8c474f3c044678e2152e6a667a8f12ac9962a480c08bcd1687627",
+    "tag": "10f96fae66c0f3756df61c308f655e72"
+  },
+  "target_command": "{\"action\":\"vault_export\",\"scope\":\"master_credentials\",\"admin\":1}"
+}

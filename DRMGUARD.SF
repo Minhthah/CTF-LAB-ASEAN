@@ -1,0 +1,21 @@
+Signature-Version: 1.0
+Created-By: 25.0.5 (Debian)
+SHA-256-Digest-Manifest: u8RHZNcWXFp2lTfBC0gmk7H9qSvxCVJbSNAdTOEYkoE=
+SHA-256-Digest-Manifest-Main-Attributes: tKvZ1eTQHE+4v3JVgyVXm529EHFX1rI
+ KXCQL8sN4DMw=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: pfYO2WNhjkuwBrmCJCVMEzHAl2arSpddw5PLMivBFt4=
+
+Name: lib/x86_64/libdrmguard.so
+SHA-256-Digest: Qa78CsVYVlzJBHsdF3BTuzI+dcp7k98CFFMAPL3oImg=
+
+Name: resources.arsc
+SHA-256-Digest: Hn2vbrubG91iyWu2WAAZskGWOIOb5z+5hFAsutHDRbg=
+
+Name: assets/stage2.bin
+SHA-256-Digest: i5s7TlGM+ERWPMwmPNaink/mzJM6luNyl1SokJosK44=
+
+Name: classes.dex
+SHA-256-Digest: bPuP4CC36qL7nlGrO7sGKPiXbTRrZsJKOxT/XEhq71s=
+

@@ -1,0 +1,7 @@
+<?php
+// DECOY legacy config - values rotated, host decommissioned.
+define('DB_NAME','chronicle_wp');
+define('DB_USER','wpuser');
+define('DB_PASSWORD','wp-L3gacy-2019');
+define('AUTH_KEY','not-a-real-secret-honeypot-0000');
+// There is no flag in this bundle.

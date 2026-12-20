@@ -1,0 +1,9 @@
+APP_NAME="Systems Chronicle"
+APP_ENV=production
+APP_DEBUG=false
+DB_HOST=127.0.0.1
+DB_USER=chronicle_ro
+DB_PASS=ch4ngem3-readonly
+SESSION_DRIVER=file
+SESSION_PATH=/tmp
+# TODO(rbraden): purge this backup after Vault migration

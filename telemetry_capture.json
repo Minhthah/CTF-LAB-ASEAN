@@ -1,0 +1,50 @@
+{
+  "network_segment": "SCADA-VLAN-104 (Pumping Station Alpha)",
+  "implant": "HydraPulse RTU Beacon",
+  "architecture": "64-bit LE",
+  "description": "Captured telemetry stream broadcast by infected RTU controller prior to emergency shutdown.",
+  "routine_packets": [
+    {
+      "packet_id": 0,
+      "sensor": "TEMPERATURE",
+      "timestamp": "2026-11-10T04:12:00Z",
+      "plaintext": "{\"t\":21}",
+      "ciphertext_hex": "0b7d3ee40eb48331"
+    },
+    {
+      "packet_id": 1,
+      "sensor": "PRESSURE",
+      "timestamp": "2026-11-10T04:12:05Z",
+      "plaintext": "{\"p\":45}",
+      "ciphertext_hex": "84f572a649713f25"
+    },
+    {
+      "packet_id": 2,
+      "sensor": "FLOW_RATE",
+      "timestamp": "2026-11-10T04:12:10Z",
+      "plaintext": "{\"f\":80}",
+      "ciphertext_hex": "59d81f22df88f23a"
+    },
+    {
+      "packet_id": 3,
+      "sensor": "LIQUID_LVL",
+      "timestamp": "2026-11-10T04:12:15Z",
+      "plaintext": "{\"l\":92}",
+      "ciphertext_hex": "3275d51f0d353b18"
+    },
+    {
+      "packet_id": 4,
+      "sensor": "VOLTAGE",
+      "timestamp": "2026-11-10T04:12:20Z",
+      "plaintext": "{\"v\":12}",
+      "ciphertext_hex": "5f32b01e48d63670"
+    }
+  ],
+  "emergency_packet": {
+    "packet_id": 5,
+    "sensor": "EMERGENCY_SHUTDOWN",
+    "timestamp": "2026-11-10T04:12:25Z",
+    "description": "Encrypted high-priority emergency transmission",
+    "ciphertext_hex": "d8114f9e6b40bc33d44b21b3fa724ecce8fddade30792a276c002537809d582bf26f72fadf0af21b309d2b1a333ae02d454d9435efb7c3a97b2d271f9099fceef49144cde0d19e507cf4df2774cc4d5bb9673712d0024f66b3713b9e75777afd6cf4d3db34083c299658b99fd4966721e8394dbac9e4ea7d474ed409baf9f04783f432b55c977fbce450"
+  }
+}

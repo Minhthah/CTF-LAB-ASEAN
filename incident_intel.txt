@@ -1,0 +1,60 @@
+================================================================================
+BLUE TEAM DEFENSIVE INCIDENT TRIAGE REPORT
+Incident Reference : INC-2026-9041 (Operation Matrix Phantom)
+Target Entity      : AJCCBC Critical Infrastructure Network
+Compromised Host   : DC-AUTH-01.corp.ajccbc.local (Active Directory Primary DC)
+Investigating Unit : Cyber Defense Center / DFIR Engineering
+Classification     : RESTRICTED // INCIDENT EVIDENCE HANDOUT
+================================================================================
+
+1. EXECUTIVE SUMMARY & DETECTION
+--------------------------------
+During continuous threat hunting on the corporate Active Directory infrastructure,
+an EDR behavioral alert flagged an anomalous background process (PID 4912)
+initiating outbound HTTPS telemetry towards an unregistered intranet mirror.
+Process memory triage captured an active memory-resident staging module
+retrieving a user avatar ('profile_avatar.png') from the employee portal.
+
+Endpoint disk forensics and memory carving confirmed that secondary C2 tasking
+instructions are covertly embedded inside the image. Standard sequential LSB
+tools (such as zsteg or linear bitplane carvers) return zero legible strings
+due to spatial coordinate permutation and multi-channel dispersion.
+
+2. FORENSIC MEMORY ARTIFACT: STAGER REVERSE-ENGINEERING
+-------------------------------------------------------
+Analysis of the carved stager module recovered the spatial extraction routine.
+The stager does not traverse pixels sequentially and does not restrict encoding
+to a single color plane.
+
+Key extraction mechanics identified from reverse engineering:
+  1. Header Derivation:
+     The loader inspects the PNG header to extract the 13-byte chunk data
+     of the IHDR chunk (immediately following the 4-byte 'IHDR' ASCII marker).
+     The 32-bit CRC32 checksum of these 13 bytes serves as the PRNG seed.
+
+  2. Spatial Permutation:
+     A list of all raster pixel coordinates in row-major order:
+       [(x, y) for y in range(height) for x in range(width)]
+     is permuted using the Python Mersenne Twister PRNG initialized with the
+     derived CRC32 seed.
+
+  3. Dynamic Color-Plane Steering:
+     Bits are not embedded in a fixed channel. The stager computes the active
+     target color channel dynamically based on coordinate parity:
+       channel_index = (x + y) % 3    (0 = Red, 1 = Green, 2 = Blue)
+     The least significant bit (LSB) of that channel carries the payload bit.
+
+  4. Payload Framing & Compression:
+     - The first 32 bits (4 bytes, big-endian) encode the payload length L.
+     - The subsequent (L * 8) bits encode the payload bytes.
+     - The payload bytes are compressed using standard DEFLATE (zlib),
+       packing the adversary's C2 staging JSON configuration.
+
+3. DEFENSIVE ANALYST OBJECTIVE
+------------------------------
+Your mission as the Incident Response Analyst:
+1. Reconstruct the extraction algorithm according to the forensic findings.
+2. Load 'profile_avatar.png', compute the exact PRNG seed, and shuffle coordinates.
+3. Extract the bitstream across the steered color planes (channel = (x + y) % 3).
+4. Parse the 4-byte length prefix, decompress the zlib payload, and recover the flag.
+================================================================================

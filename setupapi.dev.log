@@ -1,0 +1,1992 @@
+[Device Install Log]
+     OS Version = 10.0.26300
+     Service Pack = 0.0
+     Suite = 0x0100
+     ProductType = 1
+     Architecture = amd64
+
+[BeginLog]
+
+[Boot Session: 2026/11/10 18:31:14.500]
+
+>>>  [Setup Import Driver Package - C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\prnms009.Inf]
+>>>  Section start 2026/11/10 18:33:21.244
+      cmd: C:\WINDOWS\System32\spoolsv.exe
+     inf: Provider: Microsoft
+     inf: Class GUID: {4D36E979-E325-11CE-BFC1-08002BE10318}
+     inf: Driver Version: 06/21/2006,10.0.26100.4484
+     inf: Catalog File: prnms009.cat
+     ump: Import flags: 0x0000000D
+     pol: {Driver package policy check} 18:33:21.367
+     pol: {Driver package policy check - exit(0x00000000)} 18:33:21.367
+     sto: {Stage Driver Package: C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\prnms009.Inf} 18:33:21.379
+     inf:      Provider       = Microsoft
+     inf:      Class GUID     = {4d36e979-e325-11ce-bfc1-08002be10318}
+     inf:      Class Version  = 4.0
+     inf:      Driver Version = 06/21/2006,10.0.26100.4484
+     inf:      Catalog File   = prnms009.cat
+     inf:      Version Flags  = 0x00000003
+     inf:      {Query Configurability: C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\prnms009.Inf} 18:33:21.389
+     inf:           Driver package is fully isolated.
+     inf:           Driver package 'prnms009.Inf' is configurable.
+     inf:      {Query Configurability: exit(0x00000000)} 18:33:21.391
+     flq:      {FILE_QUEUE_COMMIT} 18:33:21.393
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\MPDW_devmode_map.xml' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\MPDW_devmode_map.xml'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\prnms009.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\prnms009.cat'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\prnms009.Inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\prnms009.Inf'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\MPDW-PDC.xml' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\MPDW-PDC.xml'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\MPDW-manifest.ini' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\MPDW-manifest.ini'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\MPDW-pipelineconfig.xml' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\MPDW-pipelineconfig.xml'.
+     flq:           Copying 'C:\WINDOWS\system32\spool\tools\Microsoft Print To PDF\MPDW-constraints.js' to 'C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\MPDW-constraints.js'.
+     flq:      {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:21.474
+     sto:      {DRIVERSTORE IMPORT VALIDATE} 18:33:21.484
+     sig:           Driver package catalog is valid.
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:33:21.494
+     sig:                Key      = prnms009.Inf
+     sig:                FilePath = C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\prnms009.Inf
+     sig:                Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}\prnms009.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:21.525
+     sto:      {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:21.557
+     sig:      Signer Score  = 0x0D000003 (Inbox)
+     sig:      Signer Name   = Microsoft Windows
+     sto:      {Core Driver Package Import: prnms009.inf_amd64_8cdc889b3f73e3da} 18:33:21.561
+     sto:           {DRIVERSTORE IMPORT BEGIN} 18:33:21.561
+     sto:           {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:21.561
+     cpy:           {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{935005e8-8c86-b64b-812f-44cc3b7969d7}} 18:33:21.561
+     cpy:                Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\prnms009.inf_amd64_8cdc889b3f73e3da
+     cpy:           {Copy Directory: exit(0x00000000)} 18:33:21.565
+     idb:           {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\prnms009.inf_amd64_8cdc889b3f73e3da\prnms009.Inf} 18:33:21.571
+     idb:                Created driver package object 'prnms009.inf_amd64_8cdc889b3f73e3da' in DRIVERS database node.
+     idb:                Created driver INF file object 'oem1.inf' in DRIVERS database node.
+     idb:                Registered driver package 'prnms009.inf_amd64_8cdc889b3f73e3da' with 'oem1.inf'.
+     idb:           {Register Driver Package: exit(0x00000000)} 18:33:21.575
+     idb:           {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\prnms009.inf_amd64_8cdc889b3f73e3da\prnms009.Inf} 18:33:21.577
+     idb:                Activating driver package 'prnms009.inf_amd64_8cdc889b3f73e3da'.
+     cpy:                Published 'prnms009.inf_amd64_8cdc889b3f73e3da\prnms009.inf' to 'oem1.inf'.
+     idb:                Indexed 2 device IDs for 'prnms009.inf_amd64_8cdc889b3f73e3da'.
+     sto:                Flushed driver database node 'DRIVERS'. Time = 16 ms
+     sto:                Flushed driver database node 'SYSTEM'. Time = 31 ms
+     idb:           {Publish Driver Package: exit(0x00000000)} 18:33:21.628
+     sto:           {DRIVERSTORE IMPORT END} 18:33:21.630
+     dvi:                Flushed all driver package files to disk. Time = 8 ms
+     sig:                Installed catalog 'prnms009.cat' as 'oem1.cat'.
+     sto:           {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:21.764
+     sto:      {Core Driver Package Import: exit(0x00000000)} 18:33:21.764
+     sto: {Stage Driver Package: exit(0x00000000)} 18:33:21.766
+<<<  Section end 2026/11/10 18:33:21.794
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1002&SUBSYS_00051AF4&REV_00]
+>>>  Section start 2026/11/10 18:33:45.725
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Balloon\balloon.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:45.733
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1002]
+>>>  Section start 2026/11/10 18:33:45.735
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Balloon\balloon.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:45.739
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:45.739
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Balloon\balloon.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01\4&12829B10&0&0014}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\Program Files\Virtio-Win\Balloon\balloon.inf'
+     dvi:      {Build Driver List} 18:33:45.743
+     dvi:           Searching for hardware ID(s):
+     dvi:                pci\ven_1af4&dev_1045&subsys_11001af4&rev_01
+     dvi:                pci\ven_1af4&dev_1045&subsys_11001af4
+     dvi:                pci\ven_1af4&dev_1045&cc_00ff00
+     dvi:                pci\ven_1af4&dev_1045&cc_00ff
+     dvi:           Searching for compatible ID(s):
+     dvi:                pci\ven_1af4&dev_1045&rev_01
+     dvi:                pci\ven_1af4&dev_1045
+     dvi:                pci\ven_1af4&cc_00ff00
+     dvi:                pci\ven_1af4&cc_00ff
+     dvi:                pci\ven_1af4
+     dvi:                pci\cc_00ff00
+     dvi:                pci\cc_00ff
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:33:45.751
+     sig:                Key      = balloon.inf
+     sig:                FilePath = c:\program files\virtio-win\balloon\balloon.inf
+     sig:                Catalog  = c:\program files\virtio-win\balloon\Balloon.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:45.773
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01
+     dvi:                InfName      - c:\program files\virtio-win\balloon\balloon.inf
+     dvi:                DevDesc      - VirtIO Balloon Driver
+     dvi:                Section      - BALLOON_Device.NT
+     dvi:                Rank         - 0x00ff0000
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 07/09/2025
+     dvi:                Version      - 100.101.104.28500
+     dvi:      {Build Driver List - exit(0x00000000)} 18:33:45.775
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:33:45.775
+     dvi:           Default installer: Enter 18:33:45.776
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - VirtIO Balloon Driver
+     dvi:                          InfFile     - c:\program files\virtio-win\balloon\balloon.inf
+     dvi:                          Section     - BALLOON_Device
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:33:45.778
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - balloon.inf
+     ndv:           Driver Date    - 07/09/2025
+     ndv:           Driver Version - 100.101.104.28500
+     sto:      {Setup Import Driver Package: c:\program files\virtio-win\balloon\balloon.inf} 18:33:45.780
+     inf:           Provider: Red Hat, Inc.
+     inf:           Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version: 07/09/2025,100.101.104.28500
+     inf:           Catalog File: Balloon.cat
+     ump:           Import flags: 0x00000001
+     pol:           {Driver package policy check} 18:33:45.791
+     pol:           {Driver package policy check - exit(0x00000000)} 18:33:45.792
+     sto:           {Stage Driver Package: c:\program files\virtio-win\balloon\balloon.inf} 18:33:45.792
+     inf:                Provider       = Red Hat, Inc.
+     inf:                Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                Driver Version = 07/09/2025,100.101.104.28500
+     inf:                Catalog File   = Balloon.cat
+     inf:                Version Flags  = 0x00000003
+     inf:                {Query Configurability: c:\program files\virtio-win\balloon\balloon.inf} 18:33:45.808
+     inf:                     Driver package is fully isolated.
+     inf:                     Driver package uses WDF.
+     inf:                     Driver package 'balloon.inf' is configurable.
+     inf:                {Query Configurability: exit(0x00000000)} 18:33:45.812
+     flq:                {FILE_QUEUE_COMMIT} 18:33:45.812
+     flq:                     Copying 'c:\program files\virtio-win\balloon\Balloon.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\Balloon.cat'.
+     flq:                     Copying 'c:\program files\virtio-win\balloon\balloon.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\balloon.inf'.
+     flq:                     Copying 'c:\program files\virtio-win\balloon\balloon.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\balloon.sys'.
+     flq:                {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:45.842
+     sto:                {DRIVERSTORE IMPORT VALIDATE} 18:33:45.842
+     sig:                     Driver package catalog is valid.
+     sig:                     {_VERIFY_FILE_SIGNATURE} 18:33:45.852
+     sig:                          Key      = balloon.inf
+     sig:                          FilePath = C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\balloon.inf
+     sig:                          Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\Balloon.cat
+     sig:                          Success: File is signed in catalog.
+     sig:                     {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:45.868
+     sto:                {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:45.870
+     sig:                Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}\Balloon.cat
+     sig:                Signer Score  = 0x0D000005 (WHQL)
+     sig:                Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:                Signer Status = Attested
+     sig:                Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:                {Core Driver Package Import: balloon.inf_amd64_b624a3307b73acf3} 18:33:45.880
+     sto:                     {DRIVERSTORE IMPORT BEGIN} 18:33:45.880
+     sto:                     {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:45.882
+     cpy:                     {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{8bb41e74-f1ce-8646-be28-5e7cd8d37bae}} 18:33:45.882
+     cpy:                          Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\balloon.inf_amd64_b624a3307b73acf3
+     cpy:                     {Copy Directory: exit(0x00000000)} 18:33:45.882
+     idb:                     {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\balloon.inf_amd64_b624a3307b73acf3\balloon.inf} 18:33:45.886
+     idb:                          Created driver package object 'balloon.inf_amd64_b624a3307b73acf3' in SYSTEM database node.
+     idb:                          Created driver INF file object 'oem2.inf' in SYSTEM database node.
+     idb:                          Registered driver package 'balloon.inf_amd64_b624a3307b73acf3' with 'oem2.inf'.
+     idb:                     {Register Driver Package: exit(0x00000000)} 18:33:45.889
+     idb:                     {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\balloon.inf_amd64_b624a3307b73acf3\balloon.inf} 18:33:45.891
+     idb:                          Activating driver package 'balloon.inf_amd64_b624a3307b73acf3'.
+     cpy:                          Published 'balloon.inf_amd64_b624a3307b73acf3\balloon.inf' to 'oem2.inf'.
+     idb:                          Indexed 5 device IDs for 'balloon.inf_amd64_b624a3307b73acf3'.
+     sto:                          Flushed driver database node 'SYSTEM'. Time = 31 ms
+     idb:                     {Publish Driver Package: exit(0x00000000)} 18:33:45.931
+     sto:                     {DRIVERSTORE IMPORT END} 18:33:45.931
+     dvi:                          Flushed all driver package files to disk. Time = 8 ms
+     sig:                          Installed catalog 'Balloon.cat' as 'oem2.cat'.
+     sto:                     {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:45.945
+     sto:                {Core Driver Package Import: exit(0x00000000)} 18:33:45.945
+     sto:           {Stage Driver Package: exit(0x00000000)} 18:33:45.945
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:33:45.963
+     dvi:      Searching for hardware ID(s):
+     dvi:           pci\ven_1af4&dev_1045&subsys_11001af4&rev_01
+     dvi:           pci\ven_1af4&dev_1045&subsys_11001af4
+     dvi:           pci\ven_1af4&dev_1045&cc_00ff00
+     dvi:           pci\ven_1af4&dev_1045&cc_00ff
+     dvi:      Searching for compatible ID(s):
+     dvi:           pci\ven_1af4&dev_1045&rev_01
+     dvi:           pci\ven_1af4&dev_1045
+     dvi:           pci\ven_1af4&cc_00ff00
+     dvi:           pci\ven_1af4&cc_00ff
+     dvi:           pci\ven_1af4
+     dvi:           pci\cc_00ff00
+     dvi:           pci\cc_00ff
+     dvi:      Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01\4&12829B10&0&0014}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:33:45.981
+     dvi:                {Configure Device - PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01\4&12829B10&0&0014} 18:33:45.982
+     dvi:                     Device Status: 0x01806400 [0x1c - 0xc0000490]
+     dvi:                     Config Flags: 0x00000060
+     dvi:                     Parent Device: PCI\VEN_1B36&DEV_000C&SUBSYS_00001B36&REV_00\3&11583659&0&14
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\balloon.inf_amd64_b624a3307b73acf3\balloon.inf} 18:33:45.984
+     sto:                          Source Filter  = pci\ven_1af4&dev_1045&subsys_11001af4&rev_01
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable BootCritical
+     inf:                          {Configure Driver: VirtIO Balloon Driver}
+     inf:                               Section Name = BALLOON_Device.NT
+     inf:                               {Add Service: BALLOON}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 3
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 1
+     inf:                                    Image Path    = \SystemRoot\System32\DriverStore\FileRepository\balloon.inf_amd64_b624a3307b73acf3\balloon.sys
+     inf:                                    Display Name  = VirtIO Balloon Service
+     inf:                                    Created new service 'BALLOON'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01
+     inf:                               Compatible Id = PCI\VEN_1AF4&DEV_1045
+     inf:                               {Configure Driver Configuration: BALLOON_Device.NT}
+     inf:                                    Service Name  = BALLOON
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:33:46.008
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:46.008
+     sto:                          Driver configuration complete.
+     sto:                     {Configure Driver Package: exit(0x00000000)} 18:33:46.010
+     dvi:                     Install Device: Configuring device. 18:33:46.010
+     dvi:                          Configuration: oem2.inf:pci\ven_1af4&dev_1045&subsys_11001af4&rev_01,BALLOON_Device
+     dvi:                     Install Device: Configuring device completed. 18:33:46.014
+     dvi:                     Device Status: 0x01806000
+     dvi:                     Install Device: Starting device 'PCI\VEN_1AF4&DEV_1045&SUBSYS_11001AF4&REV_01\4&12829B10&0&0014'. 18:33:46.014
+     dvi:                     Install Device: Starting device completed. 18:33:46.084
+     dvi:                {Configure Device - exit(0x00000000)} 18:33:46.092
+     dvi:           {Core Device Install - exit(0x00000000)} 18:33:46.095
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:33:46.105
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:33:46.107
+<<<  Section end 2026/11/10 18:33:46.115
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - ACPI\QEMU0002]
+>>>  Section start 2026/11/10 18:33:46.194
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Fwcfg\fwcfg.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - ACPI\QEMU0002\3&11583659&0}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\Program Files\Virtio-Win\Fwcfg\fwcfg.inf'
+     dvi:      {Build Driver List} 18:33:46.206
+     dvi:           Searching for hardware ID(s):
+     dvi:                acpi\ven_qemu&dev_0002
+     dvi:                acpi\qemu0002
+     dvi:                *qemu0002
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:33:46.214
+     sig:                Key      = fwcfg.inf
+     sig:                FilePath = c:\program files\virtio-win\fwcfg\fwcfg.inf
+     sig:                Catalog  = c:\program files\virtio-win\fwcfg\fwcfg.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:46.236
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - ACPI\QEMU0002
+     dvi:                InfName      - c:\program files\virtio-win\fwcfg\fwcfg.inf
+     dvi:                DevDesc      - QEMU FwCfg Device
+     dvi:                Section      - FwCfg_Device.NT
+     dvi:                Rank         - 0x00ff0001
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 07/09/2025
+     dvi:                Version      - 100.101.104.28500
+     dvi:      {Build Driver List - exit(0x00000000)} 18:33:46.246
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:33:46.246
+     dvi:           Default installer: Enter 18:33:46.272
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - QEMU FwCfg Device
+     dvi:                          InfFile     - c:\program files\virtio-win\fwcfg\fwcfg.inf
+     dvi:                          Section     - FwCfg_Device
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:33:46.278
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - fwcfg.inf
+     ndv:           Driver Date    - 07/09/2025
+     ndv:           Driver Version - 100.101.104.28500
+     sto:      {Setup Import Driver Package: c:\program files\virtio-win\fwcfg\fwcfg.inf} 18:33:46.287
+     inf:           Provider: Red Hat, Inc.
+     inf:           Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version: 07/09/2025,100.101.104.28500
+     inf:           Catalog File: fwcfg.cat
+     ump:           Import flags: 0x00000001
+     pol:           {Driver package policy check} 18:33:46.315
+     pol:           {Driver package policy check - exit(0x00000000)} 18:33:46.317
+     sto:           {Stage Driver Package: c:\program files\virtio-win\fwcfg\fwcfg.inf} 18:33:46.319
+     inf:                Provider       = Red Hat, Inc.
+     inf:                Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                Driver Version = 07/09/2025,100.101.104.28500
+     inf:                Catalog File   = fwcfg.cat
+     inf:                Version Flags  = 0x00000003
+     inf:                {Query Configurability: c:\program files\virtio-win\fwcfg\fwcfg.inf} 18:33:46.359
+     inf:                     Driver package is fully isolated.
+     inf:                     Driver package uses WDF.
+     inf:                     Driver package 'fwcfg.inf' is configurable.
+     inf:                {Query Configurability: exit(0x00000000)} 18:33:46.367
+     flq:                {FILE_QUEUE_COMMIT} 18:33:46.369
+     flq:                     Copying 'c:\program files\virtio-win\fwcfg\fwcfg.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.cat'.
+     flq:                     Copying 'c:\program files\virtio-win\fwcfg\fwcfg.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.inf'.
+     flq:                     Copying 'c:\program files\virtio-win\fwcfg\fwcfg.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.sys'.
+     flq:                {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:46.454
+     sto:                {DRIVERSTORE IMPORT VALIDATE} 18:33:46.460
+     sig:                     Driver package catalog is valid.
+     sig:                     {_VERIFY_FILE_SIGNATURE} 18:33:46.511
+     sig:                          Key      = fwcfg.inf
+     sig:                          FilePath = C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.inf
+     sig:                          Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.cat
+     sig:                          Success: File is signed in catalog.
+     sig:                     {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:46.572
+     sto:                {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:46.580
+     sig:                Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}\fwcfg.cat
+     sig:                Signer Score  = 0x0D000005 (WHQL)
+     sig:                Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:                Signer Status = Attested
+     sig:                Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:                {Core Driver Package Import: fwcfg.inf_amd64_21edb5d97e83b551} 18:33:46.610
+     sto:                     {DRIVERSTORE IMPORT BEGIN} 18:33:46.612
+     sto:                     {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:46.612
+     cpy:                     {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{4d895b3c-4f0c-004e-9c55-74e8a4161b79}} 18:33:46.614
+     cpy:                          Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\fwcfg.inf_amd64_21edb5d97e83b551
+     cpy:                     {Copy Directory: exit(0x00000000)} 18:33:46.618
+     idb:                     {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\fwcfg.inf_amd64_21edb5d97e83b551\fwcfg.inf} 18:33:46.622
+     idb:                          Created driver package object 'fwcfg.inf_amd64_21edb5d97e83b551' in SYSTEM database node.
+     idb:                          Created driver INF file object 'oem3.inf' in SYSTEM database node.
+     idb:                          Registered driver package 'fwcfg.inf_amd64_21edb5d97e83b551' with 'oem3.inf'.
+     idb:                     {Register Driver Package: exit(0x00000000)} 18:33:46.626
+     idb:                     {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\fwcfg.inf_amd64_21edb5d97e83b551\fwcfg.inf} 18:33:46.626
+     idb:                          Activating driver package 'fwcfg.inf_amd64_21edb5d97e83b551'.
+     cpy:                          Published 'fwcfg.inf_amd64_21edb5d97e83b551\fwcfg.inf' to 'oem3.inf'.
+     idb:                          Indexed 2 device IDs for 'fwcfg.inf_amd64_21edb5d97e83b551'.
+     sto:                          Flushed driver database node 'SYSTEM'. Time = 47 ms
+     idb:                     {Publish Driver Package: exit(0x00000000)} 18:33:46.671
+     sto:                     {DRIVERSTORE IMPORT END} 18:33:46.673
+     dvi:                          Flushed all driver package files to disk. Time = 12 ms
+     sig:                          Installed catalog 'fwcfg.cat' as 'oem3.cat'.
+     sto:                     {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:46.695
+     sto:                {Core Driver Package Import: exit(0x00000000)} 18:33:46.695
+     sto:           {Stage Driver Package: exit(0x00000000)} 18:33:46.699
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:33:46.737
+     dvi:      Searching for hardware ID(s):
+     dvi:           acpi\ven_qemu&dev_0002
+     dvi:           acpi\qemu0002
+     dvi:           *qemu0002
+     dvi:      Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for ACPI\QEMU0002\3&11583659&0}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:33:46.784
+     dvi:                {Configure Device - ACPI\QEMU0002\3&11583659&0} 18:33:46.788
+     dvi:                     Device Status: 0x41802400 [0x1c - 0xc0000490]
+     dvi:                     Config Flags: 0x00000060
+     dvi:                     Parent Device: ACPI\PNP0A08\0
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\fwcfg.inf_amd64_21edb5d97e83b551\fwcfg.inf} 18:33:46.794
+     sto:                          Source Filter  = acpi\qemu0002
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable BootCritical
+     inf:                          {Configure Driver: QEMU FwCfg Device}
+     inf:                               Section Name = FwCfg_Device.NT
+     inf:                               {Add Service: FwCfg}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 3
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 1
+     inf:                                    Image Path    = \SystemRoot\System32\DriverStore\FileRepository\fwcfg.inf_amd64_21edb5d97e83b551\fwcfg.sys
+     inf:                                    Display Name  = QEMU FwCfg Service
+     inf:                                    Created new service 'FwCfg'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = ACPI\QEMU0002
+     inf:                               {Configure Driver Configuration: FwCfg_Device.NT}
+     inf:                                    Service Name  = FwCfg
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:33:46.814
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:46.816
+     sto:                          Driver configuration complete.
+     sto:                     {Configure Driver Package: exit(0x00000000)} 18:33:46.818
+     dvi:                     Install Device: Configuring device. 18:33:46.818
+     dvi:                          Configuration: oem3.inf:acpi\qemu0002,FwCfg_Device
+     dvi:                     Install Device: Configuring device completed. 18:33:46.821
+     dvi:                     Device Status: 0x41802000
+     dvi:                     Install Device: Starting device 'ACPI\QEMU0002\3&11583659&0'. 18:33:46.825
+     dvi:                     Install Device: Starting device completed. 18:33:46.888
+     dvi:                {Configure Device - exit(0x00000000)} 18:33:46.891
+     dvi:           {Core Device Install - exit(0x00000000)} 18:33:46.891
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:33:46.906
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:33:46.906
+<<<  Section end 2026/11/10 18:33:46.910
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1000&SUBSYS_00011AF4&REV_00]
+>>>  Section start 2026/11/10 18:33:46.956
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Network\netkvm.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:46.965
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1000]
+>>>  Section start 2026/11/10 18:33:46.965
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Network\netkvm.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:46.971
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:46.974
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Network\netkvm.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01\4&336A283&0&0010}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\Program Files\Virtio-Win\Network\netkvm.inf'
+     dvi:      {Build Driver List} 18:33:46.981
+     dvi:           Searching for hardware ID(s):
+     dvi:                pci\ven_1af4&dev_1041&subsys_11001af4&rev_01
+     dvi:                pci\ven_1af4&dev_1041&subsys_11001af4
+     dvi:                pci\ven_1af4&dev_1041&cc_020000
+     dvi:                pci\ven_1af4&dev_1041&cc_0200
+     dvi:           Searching for compatible ID(s):
+     dvi:                pci\ven_1af4&dev_1041&rev_01
+     dvi:                pci\ven_1af4&dev_1041
+     dvi:                pci\ven_1af4&cc_020000
+     dvi:                pci\ven_1af4&cc_0200
+     dvi:                pci\ven_1af4
+     dvi:                pci\cc_020000
+     dvi:                pci\cc_0200
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:33:46.991
+     sig:                Key      = netkvm.inf
+     sig:                FilePath = c:\program files\virtio-win\network\netkvm.inf
+     sig:                Catalog  = c:\program files\virtio-win\network\netkvm.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:47.003
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01
+     dvi:                InfName      - c:\program files\virtio-win\network\netkvm.inf
+     dvi:                DevDesc      - Red Hat VirtIO Ethernet Adapter
+     dvi:                Section      - kvmnet6.ndi
+     dvi:                Rank         - 0x00ff0000
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 07/09/2025
+     dvi:                Version      - 100.101.104.28500
+     dvi:      {Build Driver List - exit(0x00000000)} 18:33:47.007
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:33:47.009
+     dvi:           Default installer: Enter 18:33:47.009
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e972-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - Red Hat VirtIO Ethernet Adapter
+     dvi:                          InfFile     - c:\program files\virtio-win\network\netkvm.inf
+     dvi:                          Section     - kvmnet6.ndi
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:33:47.013
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - netkvm.inf
+     ndv:           Driver Date    - 07/09/2025
+     ndv:           Driver Version - 100.101.104.28500
+     sto:      {Setup Import Driver Package: c:\program files\virtio-win\network\netkvm.inf} 18:33:47.019
+     inf:           Provider: Red Hat, Inc.
+     inf:           Class GUID: {4d36e972-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version: 07/09/2025,100.101.104.28500
+     inf:           Catalog File: netkvm.cat
+     ump:           Import flags: 0x00000001
+     pol:           {Driver package policy check} 18:33:47.037
+     pol:           {Driver package policy check - exit(0x00000000)} 18:33:47.039
+     sto:           {Stage Driver Package: c:\program files\virtio-win\network\netkvm.inf} 18:33:47.042
+     inf:                Provider       = Red Hat, Inc.
+     inf:                Class GUID     = {4d36e972-e325-11ce-bfc1-08002be10318}
+     inf:                Driver Version = 07/09/2025,100.101.104.28500
+     inf:                Catalog File   = netkvm.cat
+     inf:                Version Flags  = 0x00000003
+     inf:                {Query Configurability: c:\program files\virtio-win\network\netkvm.inf} 18:33:47.068
+     inf:                     Driver package is partially isolated.
+     inf:                     Driver package 'netkvm.inf' is configurable.
+     inf:                {Query Configurability: exit(0x00000000)} 18:33:47.074
+     flq:                {FILE_QUEUE_COMMIT} 18:33:47.078
+     flq:                     Copying 'c:\program files\virtio-win\network\netkvm.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.cat'.
+     flq:                     Copying 'c:\program files\virtio-win\network\netkvm.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.inf'.
+     flq:                     Copying 'c:\program files\virtio-win\network\netkvm.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.sys'.
+     flq:                     Copying 'c:\program files\virtio-win\network\netkvmp.exe' to 'C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvmp.exe'.
+     flq:                {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:47.157
+     sto:                {DRIVERSTORE IMPORT VALIDATE} 18:33:47.161
+     sig:                     Driver package catalog is valid.
+     sig:                     {_VERIFY_FILE_SIGNATURE} 18:33:47.185
+     sig:                          Key      = netkvm.inf
+     sig:                          FilePath = C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.inf
+     sig:                          Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.cat
+     sig:                          Success: File is signed in catalog.
+     sig:                     {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:47.218
+     sto:                {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:47.220
+     sig:                Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}\netkvm.cat
+     sig:                Signer Score  = 0x0D000005 (WHQL)
+     sig:                Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:                Signer Status = Attested
+     sig:                Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:                {Core Driver Package Import: netkvm.inf_amd64_9549f21367c38756} 18:33:47.240
+     sto:                     {DRIVERSTORE IMPORT BEGIN} 18:33:47.240
+     sto:                     {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:47.240
+     cpy:                     {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{ecd925dc-e753-af47-8abd-1f8cca66fd1f}} 18:33:47.240
+     cpy:                          Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756
+     cpy:                     {Copy Directory: exit(0x00000000)} 18:33:47.248
+     idb:                     {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756\netkvm.inf} 18:33:47.262
+     idb:                          Created driver package object 'netkvm.inf_amd64_9549f21367c38756' in DRIVERS database node.
+     idb:                          Created driver INF file object 'oem4.inf' in DRIVERS database node.
+     idb:                          Registered driver package 'netkvm.inf_amd64_9549f21367c38756' with 'oem4.inf'.
+     idb:                     {Register Driver Package: exit(0x00000000)} 18:33:47.270
+     idb:                     {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756\netkvm.inf} 18:33:47.270
+     idb:                          Activating driver package 'netkvm.inf_amd64_9549f21367c38756'.
+     cpy:                          Published 'netkvm.inf_amd64_9549f21367c38756\netkvm.inf' to 'oem4.inf'.
+     idb:                          Indexed 5 device IDs for 'netkvm.inf_amd64_9549f21367c38756'.
+     sto:                          Flushed driver database node 'DRIVERS'. Time = 16 ms
+     sto:                          Flushed driver database node 'SYSTEM'. Time = 31 ms
+     idb:                     {Publish Driver Package: exit(0x00000000)} 18:33:47.331
+     sto:                     {DRIVERSTORE IMPORT END} 18:33:47.335
+     dvi:                          Flushed all driver package files to disk. Time = 8 ms
+     sig:                          Installed catalog 'netkvm.cat' as 'oem4.cat'.
+     sto:                     {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:47.355
+     sto:                {Core Driver Package Import: exit(0x00000000)} 18:33:47.355
+     sto:           {Stage Driver Package: exit(0x00000000)} 18:33:47.357
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:33:47.390
+     dvi:      Searching for hardware ID(s):
+     dvi:           pci\ven_1af4&dev_1041&subsys_11001af4&rev_01
+     dvi:           pci\ven_1af4&dev_1041&subsys_11001af4
+     dvi:           pci\ven_1af4&dev_1041&cc_020000
+     dvi:           pci\ven_1af4&dev_1041&cc_0200
+     dvi:      Searching for compatible ID(s):
+     dvi:           pci\ven_1af4&dev_1041&rev_01
+     dvi:           pci\ven_1af4&dev_1041
+     dvi:           pci\ven_1af4&cc_020000
+     dvi:           pci\ven_1af4&cc_0200
+     dvi:           pci\ven_1af4
+     dvi:           pci\cc_020000
+     dvi:           pci\cc_0200
+     dvi:      Class GUID of device changed to: {4d36e972-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01\4&336A283&0&0010}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:33:47.434
+     dvi:                {Configure Device - PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01\4&336A283&0&0010} 18:33:47.436
+     dvi:                     Device Status: 0x01806400 [0x1c - 0xc0000490]
+     dvi:                     Config Flags: 0x00000060
+     dvi:                     Parent Device: PCI\VEN_1B36&DEV_000C&SUBSYS_00001B36&REV_00\3&11583659&0&10
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756\netkvm.inf} 18:33:47.439
+     sto:                          Source Filter  = pci\ven_1af4&dev_1041&subsys_11001af4&rev_01
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e972-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable
+     inf:                          {Configure Driver: Red Hat VirtIO Ethernet Adapter}
+     inf:                               Section Name = kvmnet6.ndi
+     inf:                               {Add Service: netkvm}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 3
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 1
+     inf:                                    Image Path    = \SystemRoot\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756\netkvm.sys
+     inf:                                    Display Name  = Red Hat VirtIO Ethernet Adapter Service
+     inf:                                    Group         = NDIS
+     inf:                                    Created new service 'netkvm'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01
+     inf:                               Compatible Id = PCI\VEN_1AF4&DEV_1041
+     inf:                               {Configure Driver Configuration: kvmnet6.ndi}
+     inf:                                    Service Name  = netkvm
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:33:47.475
+     flq:                               Hardlinking 'C:\WINDOWS\System32\DriverStore\FileRepository\netkvm.inf_amd64_9549f21367c38756\netkvmp.exe' to 'C:\WINDOWS\System32\netkvmp.exe'.
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:47.516
+     sto:                          Driver configuration complete.
+     dvi:                          Existing files modified, may need to restart related services.
+     sto:                     {Configure Driver Package: exit(0x00000bc3)} 18:33:47.528
+     dvi:                     Restart required for any devices using this driver.
+     dvi:                     Install Device: Configuring device. 18:33:47.534
+     dvi:                          Configuration: oem4.inf:pci\ven_1af4&dev_1041&subsys_11001af4&rev_01,kvmnet6.ndi
+     dvi:                     Install Device: Configuring device completed. 18:33:47.560
+     dvi:                     Device Status: 0x01806000
+     dvi:                     {Restarting Devices} 18:33:47.568
+     dvi:                          Start: PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01\4&336A283&0&0010
+!    dvi:                          Device 'PCI\VEN_1AF4&DEV_1041&SUBSYS_11001AF4&REV_01\4&336A283&0&0010' pending start: Device has problem: 0x38 (CM_PROB_NEED_CLASS_CONFIG), problem status: 0x00000000.
+     dvi:                     {Restarting Devices exit} 18:33:47.660
+     dvi:                {Configure Device - exit(0x00000000)} 18:33:47.662
+     dvi:           {Core Device Install - exit(0x00000000)} 18:33:47.664
+     dvi:           Waiting for device post-install to complete. 18:33:47.666
+     dvi:           Device post-install completed. 18:33:48.044
+     dvi:           Device Status: 0x0180600a
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:33:48.237
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:33:48.237
+<<<  Section end 2026/11/10 18:33:48.239
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - ACPI\QEMU0001]
+>>>  Section start 2026/11/10 18:33:48.373
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:48.465
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf]
+>>>  Section start 2026/11/10 18:33:48.481
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf} 18:33:48.566
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: pvpanic.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:48.839
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:48.857
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf} 18:33:48.866
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = pvpanic.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf} 18:33:49.622
+     inf:                Driver package is fully isolated.
+     inf:                Driver package uses WDF.
+     inf:                Driver package 'pvpanic.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:49.843
+     flq:           {FILE_QUEUE_COMMIT} 18:33:49.882
+     flq:                Copying 'C:\Program Files\Virtio-Win\Pvpanic\pvpanic.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Pvpanic\pvpanic.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Pvpanic\pvpanic.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.sys'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:50.161
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:50.188
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:50.204
+     sig:                     Key      = pvpanic.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:50.417
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:50.453
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}\pvpanic.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: pvpanic.inf_amd64_8a24925b36a10eec} 18:33:50.583
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:50.585
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:50.585
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{13242bcc-bcae-f645-ac94-738c7e83f16f}} 18:33:50.607
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\pvpanic.inf_amd64_8a24925b36a10eec
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:50.632
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\pvpanic.inf_amd64_8a24925b36a10eec\pvpanic.inf} 18:33:50.646
+     idb:                     Created driver package object 'pvpanic.inf_amd64_8a24925b36a10eec' in SYSTEM database node.
+     idb:                     Created driver INF file object 'oem5.inf' in SYSTEM database node.
+     idb:                     Registered driver package 'pvpanic.inf_amd64_8a24925b36a10eec' with 'oem5.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:50.687
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\pvpanic.inf_amd64_8a24925b36a10eec\pvpanic.inf} 18:33:50.695
+     idb:                     Activating driver package 'pvpanic.inf_amd64_8a24925b36a10eec'.
+     cpy:                     Published 'pvpanic.inf_amd64_8a24925b36a10eec\pvpanic.inf' to 'oem5.inf'.
+     idb:                     Indexed 2 device IDs for 'pvpanic.inf_amd64_8a24925b36a10eec'.
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 47 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:50.780
+     sto:                {DRIVERSTORE IMPORT END} 18:33:50.833
+     dvi:                     Flushed all driver package files to disk. Time = 68 ms
+     sig:                     Installed catalog 'pvpanic.cat' as 'oem5.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:51.590
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:51.592
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:51.596
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:51.994
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\pvpanic.inf_amd64_8a24925b36a10eec\pvpanic.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem5.inf
+<<<  Section end 2026/11/10 18:33:51.999
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1B36&DEV_0002]
+>>>  Section start 2026/11/10 18:33:53.648
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:53.854
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1B36&DEV_0003]
+>>>  Section start 2026/11/10 18:33:53.858
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:54.023
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1B36&DEV_0004]
+>>>  Section start 2026/11/10 18:33:54.045
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:54.327
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf]
+>>>  Section start 2026/11/10 18:33:54.377
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf} 18:33:54.450
+     inf:      Provider: QEMU
+     inf:      Class GUID: {4d36e971-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 05/21/2022,100.90.104.22100
+     inf:      Catalog File: qemupciserial.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:55.901
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:55.911
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf} 18:33:55.911
+     inf:           Provider       = QEMU
+     inf:           Class GUID     = {4d36e971-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 05/21/2022,100.90.104.22100
+     inf:           Catalog File   = qemupciserial.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf} 18:33:55.927
+     inf:                Driver package 'qemupciserial.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:55.931
+     flq:           {FILE_QUEUE_COMMIT} 18:33:55.931
+     flq:                Copying 'C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}\qemupciserial.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Qemupciserial\qemupciserial.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}\qemupciserial.inf'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:55.939
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:55.941
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:55.953
+     sig:                     Key      = qemupciserial.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}\qemupciserial.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}\qemupciserial.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:56.014
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:56.016
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}\qemupciserial.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_14287018923493806_1152921505694894805
+     sto:           {Core Driver Package Import: qemupciserial.inf_amd64_1c232c0b9627cd6f} 18:33:56.042
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:56.042
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:56.042
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{6d7a7d96-c185-964b-865c-02f19982ae33}} 18:33:56.042
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\qemupciserial.inf_amd64_1c232c0b9627cd6f
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:56.044
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\qemupciserial.inf_amd64_1c232c0b9627cd6f\qemupciserial.inf} 18:33:56.048
+     idb:                     Created driver package object 'qemupciserial.inf_amd64_1c232c0b9627cd6f' in DRIVERS database node.
+     idb:                     Created driver INF file object 'oem6.inf' in DRIVERS database node.
+     idb:                     Registered driver package 'qemupciserial.inf_amd64_1c232c0b9627cd6f' with 'oem6.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:56.053
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\qemupciserial.inf_amd64_1c232c0b9627cd6f\qemupciserial.inf} 18:33:56.053
+     idb:                     Activating driver package 'qemupciserial.inf_amd64_1c232c0b9627cd6f'.
+     cpy:                     Published 'qemupciserial.inf_amd64_1c232c0b9627cd6f\qemupciserial.inf' to 'oem6.inf'.
+     idb:                     Indexed 4 device IDs for 'qemupciserial.inf_amd64_1c232c0b9627cd6f'.
+     sto:                     Flushed driver database node 'DRIVERS'. Time = 15 ms
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 0 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:56.089
+     sto:                {DRIVERSTORE IMPORT END} 18:33:56.091
+     dvi:                     Flushed all driver package files to disk. Time = 8 ms
+     sig:                     Installed catalog 'qemupciserial.cat' as 'oem6.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:56.172
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:56.190
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:56.190
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:56.229
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\qemupciserial.inf_amd64_1c232c0b9627cd6f\qemupciserial.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem6.inf
+<<<  Section end 2026/11/10 18:33:56.229
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_105A&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:56.274
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\VioFS\viofs.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:56.296
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_105A]
+>>>  Section start 2026/11/10 18:33:56.302
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\VioFS\viofs.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:56.326
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\VioFS\viofs.inf]
+>>>  Section start 2026/11/10 18:33:56.335
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\VioFS\viofs.inf} 18:33:56.337
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: viofs.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:56.438
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:56.450
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\VioFS\viofs.inf} 18:33:56.456
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = viofs.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\VioFS\viofs.inf} 18:33:56.476
+     inf:                Driver package is fully isolated.
+     inf:                Driver package uses WDF.
+     inf:                Driver package 'viofs.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:56.478
+     flq:           {FILE_QUEUE_COMMIT} 18:33:56.480
+     flq:                Copying 'C:\Program Files\Virtio-Win\VioFS\viofs.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\VioFS\viofs.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\VioFS\viofs.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.sys'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:56.509
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:56.511
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:56.521
+     sig:                     Key      = viofs.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:56.612
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:56.614
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}\viofs.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: viofs.inf_amd64_60034dd27c706087} 18:33:56.628
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:56.628
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:56.630
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{a8defc0b-0470-b047-bf6a-1077ba5824fc}} 18:33:56.630
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\viofs.inf_amd64_60034dd27c706087
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:56.632
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viofs.inf_amd64_60034dd27c706087\viofs.inf} 18:33:56.665
+     idb:                     Created driver package object 'viofs.inf_amd64_60034dd27c706087' in SYSTEM database node.
+     idb:                     Created driver INF file object 'oem7.inf' in SYSTEM database node.
+     idb:                     Registered driver package 'viofs.inf_amd64_60034dd27c706087' with 'oem7.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:56.685
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viofs.inf_amd64_60034dd27c706087\viofs.inf} 18:33:56.687
+     idb:                     Activating driver package 'viofs.inf_amd64_60034dd27c706087'.
+     cpy:                     Published 'viofs.inf_amd64_60034dd27c706087\viofs.inf' to 'oem7.inf'.
+     idb:                     Indexed 3 device IDs for 'viofs.inf_amd64_60034dd27c706087'.
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 47 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:56.750
+     sto:                {DRIVERSTORE IMPORT END} 18:33:56.752
+     dvi:                     Flushed all driver package files to disk. Time = 24 ms
+     sig:                     Installed catalog 'viofs.cat' as 'oem7.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:56.839
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:56.839
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:56.841
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:56.933
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\viofs.inf_amd64_60034dd27c706087\viofs.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem7.inf
+<<<  Section end 2026/11/10 18:33:56.939
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1050&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:57.127
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:57.212
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1050]
+>>>  Section start 2026/11/10 18:33:57.220
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:57.293
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf]
+>>>  Section start 2026/11/10 18:33:57.309
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf} 18:33:57.328
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4d36e968-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: viogpudo.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:57.399
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:57.399
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf} 18:33:57.399
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e968-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = viogpudo.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf} 18:33:57.419
+     inf:                Driver package is fully isolated.
+     inf:                Driver package 'viogpudo.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:57.423
+     flq:           {FILE_QUEUE_COMMIT} 18:33:57.423
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viogpudo\viogpudo.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viogpudo\viogpudo.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viogpudo\viogpudo.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.sys'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:57.470
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:57.474
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:57.486
+     sig:                     Key      = viogpudo.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:57.508
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:57.510
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}\viogpudo.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: viogpudo.inf_amd64_d1816df2ef9c583c} 18:33:57.526
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:57.526
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:57.526
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{53afd284-49d5-e942-8296-61da835bbbab}} 18:33:57.528
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\viogpudo.inf_amd64_d1816df2ef9c583c
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:57.530
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viogpudo.inf_amd64_d1816df2ef9c583c\viogpudo.inf} 18:33:57.537
+     idb:                     Created driver package object 'viogpudo.inf_amd64_d1816df2ef9c583c' in DRIVERS database node.
+     idb:                     Created driver INF file object 'oem8.inf' in DRIVERS database node.
+     idb:                     Registered driver package 'viogpudo.inf_amd64_d1816df2ef9c583c' with 'oem8.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:57.541
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viogpudo.inf_amd64_d1816df2ef9c583c\viogpudo.inf} 18:33:57.541
+     idb:                     Activating driver package 'viogpudo.inf_amd64_d1816df2ef9c583c'.
+     cpy:                     Published 'viogpudo.inf_amd64_d1816df2ef9c583c\viogpudo.inf' to 'oem8.inf'.
+     idb:                     Indexed 3 device IDs for 'viogpudo.inf_amd64_d1816df2ef9c583c'.
+     sto:                     Flushed driver database node 'DRIVERS'. Time = 0 ms
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 31 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:57.579
+     sto:                {DRIVERSTORE IMPORT END} 18:33:57.581
+     dvi:                     Flushed all driver package files to disk. Time = 14 ms
+     sig:                     Installed catalog 'viogpudo.cat' as 'oem8.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:57.611
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:57.614
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:57.616
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:57.654
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\viogpudo.inf_amd64_d1816df2ef9c583c\viogpudo.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem8.inf
+<<<  Section end 2026/11/10 18:33:57.656
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1052&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:57.684
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:57.940
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1052]
+>>>  Section start 2026/11/10 18:33:57.954
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.019
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - VIOINPUT\REV_01]
+>>>  Section start 2026/11/10 18:33:58.033
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.059
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Vioinput\vioinput.inf]
+>>>  Section start 2026/11/10 18:33:58.063
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf} 18:33:58.067
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: vioinput.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:58.128
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:58.128
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf} 18:33:58.130
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = vioinput.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Vioinput\vioinput.inf} 18:33:58.146
+     inf:                Driver package is fully isolated.
+     inf:                Driver package uses WDF.
+     inf:                Driver package 'vioinput.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:58.148
+     flq:           {FILE_QUEUE_COMMIT} 18:33:58.148
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioinput\vioinput.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioinput\vioinput.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioinput\vioinput.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.sys'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioinput\viohidkmdf.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\viohidkmdf.sys'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:58.211
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:58.213
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:58.223
+     sig:                     Key      = vioinput.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:58.282
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:58.286
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}\vioinput.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: vioinput.inf_amd64_05905547bfcff1b1} 18:33:58.308
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:58.308
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:58.308
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{5a8a94b6-b5cf-6c4b-b350-d6daefe50520}} 18:33:58.310
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\vioinput.inf_amd64_05905547bfcff1b1
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:58.314
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioinput.inf_amd64_05905547bfcff1b1\vioinput.inf} 18:33:58.324
+     idb:                     Created driver package object 'vioinput.inf_amd64_05905547bfcff1b1' in SYSTEM database node.
+     idb:                     Created driver INF file object 'oem9.inf' in SYSTEM database node.
+     idb:                     Registered driver package 'vioinput.inf_amd64_05905547bfcff1b1' with 'oem9.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:58.329
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioinput.inf_amd64_05905547bfcff1b1\vioinput.inf} 18:33:58.331
+     idb:                     Activating driver package 'vioinput.inf_amd64_05905547bfcff1b1'.
+     cpy:                     Published 'vioinput.inf_amd64_05905547bfcff1b1\vioinput.inf' to 'oem9.inf'.
+     idb:                     Indexed 4 device IDs for 'vioinput.inf_amd64_05905547bfcff1b1'.
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 31 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:58.375
+     sto:                {DRIVERSTORE IMPORT END} 18:33:58.377
+     dvi:                     Flushed all driver package files to disk. Time = 12 ms
+     sig:                     Installed catalog 'vioinput.cat' as 'oem9.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:58.403
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:58.404
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:58.406
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:58.452
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\vioinput.inf_amd64_05905547bfcff1b1\vioinput.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem9.inf
+<<<  Section end 2026/11/10 18:33:58.454
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1058&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:58.489
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viomem\viomem.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.495
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1058]
+>>>  Section start 2026/11/10 18:33:58.495
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viomem\viomem.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.501
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Viomem\viomem.inf]
+>>>  Section start 2026/11/10 18:33:58.503
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Viomem\viomem.inf} 18:33:58.503
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4d36e970-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: viomem.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:58.513
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:58.515
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Viomem\viomem.inf} 18:33:58.515
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e970-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = viomem.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Viomem\viomem.inf} 18:33:58.529
+     inf:                Driver package is fully isolated.
+     inf:                Driver package uses WDF.
+     inf:                Driver package 'viomem.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:58.533
+     flq:           {FILE_QUEUE_COMMIT} 18:33:58.535
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viomem\viomem.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.sys'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viomem\viomem.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viomem\viomem.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.inf'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:58.566
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:58.568
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:58.578
+     sig:                     Key      = viomem.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:58.598
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:58.600
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}\viomem.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: viomem.inf_amd64_a2830ae0e9bc5caa} 18:33:58.616
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:58.616
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:58.616
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{977f41f3-475e-984c-8523-63f4f4010af9}} 18:33:58.616
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\viomem.inf_amd64_a2830ae0e9bc5caa
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:58.618
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viomem.inf_amd64_a2830ae0e9bc5caa\viomem.inf} 18:33:58.626
+     idb:                     Created driver package object 'viomem.inf_amd64_a2830ae0e9bc5caa' in DRIVERS database node.
+     idb:                     Created driver INF file object 'oem10.inf' in DRIVERS database node.
+     idb:                     Registered driver package 'viomem.inf_amd64_a2830ae0e9bc5caa' with 'oem10.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:58.630
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viomem.inf_amd64_a2830ae0e9bc5caa\viomem.inf} 18:33:58.630
+     idb:                     Activating driver package 'viomem.inf_amd64_a2830ae0e9bc5caa'.
+     cpy:                     Published 'viomem.inf_amd64_a2830ae0e9bc5caa\viomem.inf' to 'oem10.inf'.
+     idb:                     Indexed 3 device IDs for 'viomem.inf_amd64_a2830ae0e9bc5caa'.
+     sto:                     Flushed driver database node 'DRIVERS'. Time = 16 ms
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 15 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:58.657
+     sto:                {DRIVERSTORE IMPORT END} 18:33:58.659
+     dvi:                     Flushed all driver package files to disk. Time = 12 ms
+     sig:                     Installed catalog 'viomem.cat' as 'oem10.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:58.679
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:58.679
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:58.679
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:58.707
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\viomem.inf_amd64_a2830ae0e9bc5caa\viomem.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem10.inf
+<<<  Section end 2026/11/10 18:33:58.707
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1005&SUBSYS_00041AF4&REV_00]
+>>>  Section start 2026/11/10 18:33:58.719
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viorng\viorng.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.724
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1005]
+>>>  Section start 2026/11/10 18:33:58.726
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viorng\viorng.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.732
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1044&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:58.732
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viorng\viorng.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.738
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1044]
+>>>  Section start 2026/11/10 18:33:58.738
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viorng\viorng.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.742
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Viorng\viorng.inf]
+>>>  Section start 2026/11/10 18:33:58.742
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Viorng\viorng.inf} 18:33:58.744
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: viorng.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:58.756
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:58.758
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Viorng\viorng.inf} 18:33:58.760
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = viorng.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Viorng\viorng.inf} 18:33:58.785
+     inf:                Driver package is partially isolated.
+     inf:                Driver package uses WDF.
+     inf:                Driver package 'viorng.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:58.788
+     flq:           {FILE_QUEUE_COMMIT} 18:33:58.790
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viorng\viorng.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viorng\viorng.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viorng\viorng.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.sys'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Viorng\viorngum.dll' to 'C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorngum.dll'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:58.829
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:58.831
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:58.841
+     sig:                     Key      = viorng.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:58.857
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:58.861
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}\viorng.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: viorng.inf_amd64_605e90aa654bcbb6} 18:33:58.870
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:58.870
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:58.870
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{0c9e5ae3-b921-9543-98e1-10f2a6c20da3}} 18:33:58.870
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\viorng.inf_amd64_605e90aa654bcbb6
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:58.873
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viorng.inf_amd64_605e90aa654bcbb6\viorng.inf} 18:33:58.880
+     idb:                     Created driver package object 'viorng.inf_amd64_605e90aa654bcbb6' in SYSTEM database node.
+     idb:                     Created driver INF file object 'oem11.inf' in SYSTEM database node.
+     idb:                     Registered driver package 'viorng.inf_amd64_605e90aa654bcbb6' with 'oem11.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:58.884
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viorng.inf_amd64_605e90aa654bcbb6\viorng.inf} 18:33:58.884
+     idb:                     Activating driver package 'viorng.inf_amd64_605e90aa654bcbb6'.
+     cpy:                     Published 'viorng.inf_amd64_605e90aa654bcbb6\viorng.inf' to 'oem11.inf'.
+     idb:                     Indexed 5 device IDs for 'viorng.inf_amd64_605e90aa654bcbb6'.
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 15 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:58.912
+     sto:                {DRIVERSTORE IMPORT END} 18:33:58.914
+     dvi:                     Flushed all driver package files to disk. Time = 14 ms
+     sig:                     Installed catalog 'viorng.cat' as 'oem11.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:58.936
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:58.936
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:58.938
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:58.955
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\viorng.inf_amd64_605e90aa654bcbb6\viorng.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem11.inf
+<<<  Section end 2026/11/10 18:33:58.957
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1004&SUBSYS_00081AF4&REV_00]
+>>>  Section start 2026/11/10 18:33:58.965
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.971
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1004]
+>>>  Section start 2026/11/10 18:33:58.973
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.981
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1048&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:58.981
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.987
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1048]
+>>>  Section start 2026/11/10 18:33:58.987
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:58.991
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [SetupCopyOEMInf - C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf]
+>>>  Section start 2026/11/10 18:33:58.991
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     inf: Copy style: 0x00000000
+     sto: {Setup Import Driver Package: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf} 18:33:58.993
+     inf:      Provider: Red Hat, Inc.
+     inf:      Class GUID: {4D36E97B-E325-11CE-BFC1-08002BE10318}
+     inf:      Driver Version: 07/09/2025,100.101.104.28500
+     inf:      Catalog File: vioscsi.cat
+     ump:      Import flags: 0x00000001
+     pol:      {Driver package policy check} 18:33:59.003
+     pol:      {Driver package policy check - exit(0x00000000)} 18:33:59.003
+     sto:      {Stage Driver Package: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf} 18:33:59.005
+     inf:           Provider       = Red Hat, Inc.
+     inf:           Class GUID     = {4d36e97b-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version = 07/09/2025,100.101.104.28500
+     inf:           Catalog File   = vioscsi.cat
+     inf:           Version Flags  = 0x00000003
+     inf:           {Query Configurability: C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf} 18:33:59.019
+     inf:                Driver package is fully isolated.
+     inf:                Driver package 'vioscsi.inf' is configurable.
+     inf:           {Query Configurability: exit(0x00000000)} 18:33:59.020
+     flq:           {FILE_QUEUE_COMMIT} 18:33:59.022
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioscsi\vioscsi.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.cat'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioscsi\vioscsi.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.inf'.
+     flq:                Copying 'C:\Program Files\Virtio-Win\Vioscsi\vioscsi.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.sys'.
+     flq:           {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:59.058
+     sto:           {DRIVERSTORE IMPORT VALIDATE} 18:33:59.060
+     sig:                Driver package catalog is valid.
+     sig:                {_VERIFY_FILE_SIGNATURE} 18:33:59.074
+     sig:                     Key      = vioscsi.inf
+     sig:                     FilePath = C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.inf
+     sig:                     Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.cat
+     sig:                     Success: File is signed in catalog.
+     sig:                {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:59.109
+     sto:           {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:59.113
+     sig:           Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}\vioscsi.cat
+     sig:           Signer Score  = 0x0D000005 (WHQL)
+     sig:           Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:           Signer Status = Attested
+     sig:           Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:           {Core Driver Package Import: vioscsi.inf_amd64_24727626b1893093} 18:33:59.133
+     sto:                {DRIVERSTORE IMPORT BEGIN} 18:33:59.133
+     sto:                {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:59.133
+     cpy:                {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{67d94b11-b0a5-7c4f-b65b-c301be0714ba}} 18:33:59.135
+     cpy:                     Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\vioscsi.inf_amd64_24727626b1893093
+     cpy:                {Copy Directory: exit(0x00000000)} 18:33:59.137
+     idb:                {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioscsi.inf_amd64_24727626b1893093\vioscsi.inf} 18:33:59.145
+     idb:                     Created driver package object 'vioscsi.inf_amd64_24727626b1893093' in SYSTEM database node.
+     idb:                     Created driver INF file object 'oem12.inf' in SYSTEM database node.
+     idb:                     Registered driver package 'vioscsi.inf_amd64_24727626b1893093' with 'oem12.inf'.
+     idb:                {Register Driver Package: exit(0x00000000)} 18:33:59.151
+     idb:                {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioscsi.inf_amd64_24727626b1893093\vioscsi.inf} 18:33:59.153
+     idb:                     Activating driver package 'vioscsi.inf_amd64_24727626b1893093'.
+     cpy:                     Published 'vioscsi.inf_amd64_24727626b1893093\vioscsi.inf' to 'oem12.inf'.
+     idb:                     Indexed 5 device IDs for 'vioscsi.inf_amd64_24727626b1893093'.
+     sto:                     Flushed driver database node 'SYSTEM'. Time = 16 ms
+     idb:                {Publish Driver Package: exit(0x00000000)} 18:33:59.180
+     sto:                {DRIVERSTORE IMPORT END} 18:33:59.182
+     dvi:                     Flushed all driver package files to disk. Time = 8 ms
+     sig:                     Installed catalog 'vioscsi.cat' as 'oem12.cat'.
+     sto:                {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:59.208
+     sto:           {Core Driver Package Import: exit(0x00000000)} 18:33:59.208
+     sto:      {Stage Driver Package: exit(0x00000000)} 18:33:59.212
+     sto: {Setup Import Driver Package - exit (0x00000000)} 18:33:59.252
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\vioscsi.inf_amd64_24727626b1893093\vioscsi.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem12.inf
+<<<  Section end 2026/11/10 18:33:59.254
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1003&SUBSYS_00031AF4&REV_00]
+>>>  Section start 2026/11/10 18:33:59.283
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioserial\vioser.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:59.291
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1003]
+>>>  Section start 2026/11/10 18:33:59.293
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioserial\vioser.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:33:59.299
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:33:59.299
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Vioserial\vioser.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01\4&28AA03CD&0&0012}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\Program Files\Virtio-Win\Vioserial\vioser.inf'
+     dvi:      {Build Driver List} 18:33:59.303
+     dvi:           Searching for hardware ID(s):
+     dvi:                pci\ven_1af4&dev_1043&subsys_11001af4&rev_01
+     dvi:                pci\ven_1af4&dev_1043&subsys_11001af4
+     dvi:                pci\ven_1af4&dev_1043&cc_078000
+     dvi:                pci\ven_1af4&dev_1043&cc_0780
+     dvi:           Searching for compatible ID(s):
+     dvi:                pci\ven_1af4&dev_1043&rev_01
+     dvi:                pci\ven_1af4&dev_1043
+     dvi:                pci\ven_1af4&cc_078000
+     dvi:                pci\ven_1af4&cc_0780
+     dvi:                pci\ven_1af4
+     dvi:                pci\cc_078000
+     dvi:                pci\cc_0780
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:33:59.311
+     sig:                Key      = vioser.inf
+     sig:                FilePath = c:\program files\virtio-win\vioserial\vioser.inf
+     sig:                Catalog  = c:\program files\virtio-win\vioserial\vioser.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:59.333
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01
+     dvi:                InfName      - c:\program files\virtio-win\vioserial\vioser.inf
+     dvi:                DevDesc      - VirtIO Serial Driver
+     dvi:                Section      - VirtioSerial_Device.NT
+     dvi:                Rank         - 0x00ff0000
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 07/09/2025
+     dvi:                Version      - 100.101.104.28500
+     dvi:      {Build Driver List - exit(0x00000000)} 18:33:59.336
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:33:59.336
+     dvi:           Default installer: Enter 18:33:59.340
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - VirtIO Serial Driver
+     dvi:                          InfFile     - c:\program files\virtio-win\vioserial\vioser.inf
+     dvi:                          Section     - VirtioSerial_Device
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:33:59.344
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - vioser.inf
+     ndv:           Driver Date    - 07/09/2025
+     ndv:           Driver Version - 100.101.104.28500
+     sto:      {Setup Import Driver Package: c:\program files\virtio-win\vioserial\vioser.inf} 18:33:59.346
+     inf:           Provider: Red Hat, Inc.
+     inf:           Class GUID: {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:           Driver Version: 07/09/2025,100.101.104.28500
+     inf:           Catalog File: vioser.cat
+     ump:           Import flags: 0x00000001
+     pol:           {Driver package policy check} 18:33:59.360
+     pol:           {Driver package policy check - exit(0x00000000)} 18:33:59.360
+     sto:           {Stage Driver Package: c:\program files\virtio-win\vioserial\vioser.inf} 18:33:59.360
+     inf:                Provider       = Red Hat, Inc.
+     inf:                Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                Driver Version = 07/09/2025,100.101.104.28500
+     inf:                Catalog File   = vioser.cat
+     inf:                Version Flags  = 0x00000003
+     inf:                {Query Configurability: c:\program files\virtio-win\vioserial\vioser.inf} 18:33:59.376
+     inf:                     Driver package is fully isolated.
+     inf:                     Driver package uses WDF.
+     inf:                     Driver package 'vioser.inf' is configurable.
+     inf:                {Query Configurability: exit(0x00000000)} 18:33:59.378
+     flq:                {FILE_QUEUE_COMMIT} 18:33:59.380
+     flq:                     Copying 'c:\program files\virtio-win\vioserial\vioser.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.cat'.
+     flq:                     Copying 'c:\program files\virtio-win\vioserial\vioser.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.inf'.
+     flq:                     Copying 'c:\program files\virtio-win\vioserial\vioser.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.sys'.
+     flq:                {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:59.412
+     sto:                {DRIVERSTORE IMPORT VALIDATE} 18:33:59.414
+     sig:                     Driver package catalog is valid.
+     sig:                     {_VERIFY_FILE_SIGNATURE} 18:33:59.425
+     sig:                          Key      = vioser.inf
+     sig:                          FilePath = C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.inf
+     sig:                          Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.cat
+     sig:                          Success: File is signed in catalog.
+     sig:                     {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:33:59.451
+     sto:                {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:33:59.453
+     sig:                Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}\vioser.cat
+     sig:                Signer Score  = 0x0D000005 (WHQL)
+     sig:                Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+!    sig:                Signer Status = Attested
+     sig:                Submission ID = 30097770_13771730929169208_1152921505699737970
+     sto:                {Core Driver Package Import: vioser.inf_amd64_5b2f5a60c17d1ff5} 18:33:59.465
+     sto:                     {DRIVERSTORE IMPORT BEGIN} 18:33:59.465
+     sto:                     {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:33:59.467
+     cpy:                     {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{ac4cb39f-96d5-2b4e-ada4-e0d9db47578e}} 18:33:59.467
+     cpy:                          Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\vioser.inf_amd64_5b2f5a60c17d1ff5
+     cpy:                     {Copy Directory: exit(0x00000000)} 18:33:59.469
+     idb:                     {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioser.inf_amd64_5b2f5a60c17d1ff5\vioser.inf} 18:33:59.475
+     idb:                          Created driver package object 'vioser.inf_amd64_5b2f5a60c17d1ff5' in SYSTEM database node.
+     idb:                          Created driver INF file object 'oem13.inf' in SYSTEM database node.
+     idb:                          Registered driver package 'vioser.inf_amd64_5b2f5a60c17d1ff5' with 'oem13.inf'.
+     idb:                     {Register Driver Package: exit(0x00000000)} 18:33:59.477
+     idb:                     {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioser.inf_amd64_5b2f5a60c17d1ff5\vioser.inf} 18:33:59.479
+     idb:                          Activating driver package 'vioser.inf_amd64_5b2f5a60c17d1ff5'.
+     cpy:                          Published 'vioser.inf_amd64_5b2f5a60c17d1ff5\vioser.inf' to 'oem13.inf'.
+     idb:                          Indexed 5 device IDs for 'vioser.inf_amd64_5b2f5a60c17d1ff5'.
+     sto:                          Flushed driver database node 'SYSTEM'. Time = 16 ms
+     idb:                     {Publish Driver Package: exit(0x00000000)} 18:33:59.500
+     sto:                     {DRIVERSTORE IMPORT END} 18:33:59.504
+     dvi:                          Flushed all driver package files to disk. Time = 26 ms
+     sig:                          Installed catalog 'vioser.cat' as 'oem13.cat'.
+     sto:                     {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:33:59.536
+     sto:                {Core Driver Package Import: exit(0x00000000)} 18:33:59.538
+     sto:           {Stage Driver Package: exit(0x00000000)} 18:33:59.540
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:33:59.581
+     dvi:      Searching for hardware ID(s):
+     dvi:           pci\ven_1af4&dev_1043&subsys_11001af4&rev_01
+     dvi:           pci\ven_1af4&dev_1043&subsys_11001af4
+     dvi:           pci\ven_1af4&dev_1043&cc_078000
+     dvi:           pci\ven_1af4&dev_1043&cc_0780
+     dvi:      Searching for compatible ID(s):
+     dvi:           pci\ven_1af4&dev_1043&rev_01
+     dvi:           pci\ven_1af4&dev_1043
+     dvi:           pci\ven_1af4&cc_078000
+     dvi:           pci\ven_1af4&cc_0780
+     dvi:           pci\ven_1af4
+     dvi:           pci\cc_078000
+     dvi:           pci\cc_0780
+     dvi:      Class GUID of device changed to: {4d36e97d-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01\4&28AA03CD&0&0012}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:33:59.629
+     dvi:                {Configure Device - PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01\4&28AA03CD&0&0012} 18:33:59.631
+     dvi:                     Device Status: 0x01806400 [0x1c - 0xc0000490]
+     dvi:                     Config Flags: 0x00000060
+     dvi:                     Parent Device: PCI\VEN_1B36&DEV_000C&SUBSYS_00001B36&REV_00\3&11583659&0&12
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\vioser.inf_amd64_5b2f5a60c17d1ff5\vioser.inf} 18:33:59.637
+     sto:                          Source Filter  = pci\ven_1af4&dev_1043&subsys_11001af4&rev_01
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e97d-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable BootCritical
+     inf:                          {Configure Driver: VirtIO Serial Driver}
+     inf:                               Section Name = VirtioSerial_Device.NT
+     inf:                               {Add Service: VirtioSerial}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 3
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 1
+     inf:                                    Image Path    = \SystemRoot\System32\DriverStore\FileRepository\vioser.inf_amd64_5b2f5a60c17d1ff5\vioser.sys
+     inf:                                    Display Name  = VirtIO Serial Service
+     inf:                                    Created new service 'VirtioSerial'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01
+     inf:                               Compatible Id = PCI\VEN_1AF4&DEV_1043
+     inf:                               {Configure Driver Configuration: VirtioSerial_Device.NT}
+     inf:                                    Service Name  = VirtioSerial
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:33:59.666
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:33:59.668
+     sto:                          Driver configuration complete.
+     sto:                     {Configure Driver Package: exit(0x00000000)} 18:33:59.668
+     dvi:                     Install Device: Configuring device. 18:33:59.670
+     dvi:                          Configuration: oem13.inf:pci\ven_1af4&dev_1043&subsys_11001af4&rev_01,VirtioSerial_Device
+     dvi:                     Install Device: Configuring device completed. 18:33:59.672
+     dvi:                     Device Status: 0x01806000
+     dvi:                     Install Device: Starting device 'PCI\VEN_1AF4&DEV_1043&SUBSYS_11001AF4&REV_01\4&28AA03CD&0&0012'. 18:33:59.674
+     dvi:                     Install Device: Starting device completed. 18:34:00.151
+     dvi:                {Configure Device - exit(0x00000000)} 18:34:00.153
+     dvi:           {Core Device Install - exit(0x00000000)} 18:34:00.201
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:34:00.321
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:34:00.321
+<<<  Section end 2026/11/10 18:34:00.322
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1001&SUBSYS_00021AF4&REV_00]
+>>>  Section start 2026/11/10 18:34:00.835
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viostor\viostor.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:34:01.047
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1001]
+>>>  Section start 2026/11/10 18:34:01.102
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viostor\viostor.inf
+     ndv: Install flags: 0x00000001
+!    ndv: Unable to find any matching devices.
+<<<  Section end 2026/11/10 18:34:01.236
+<<<  [Exit status: FAILURE(0xe000020b)]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01]
+>>>  Section start 2026/11/10 18:34:01.244
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding 4453965D539478A59EBB01044E64C670 E Global\MSI0000
+     ndv: INF path: C:\Program Files\Virtio-Win\Viostor\viostor.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01\4&3B63B472&0&0013}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\Program Files\Virtio-Win\Viostor\viostor.inf'
+     dvi:      {Build Driver List} 18:34:01.467
+     dvi:           Searching for hardware ID(s):
+     dvi:                pci\ven_1af4&dev_1042&subsys_11001af4&rev_01
+     dvi:                pci\ven_1af4&dev_1042&subsys_11001af4
+     dvi:                pci\ven_1af4&dev_1042&cc_010000
+     dvi:                pci\ven_1af4&dev_1042&cc_0100
+     dvi:           Searching for compatible ID(s):
+     dvi:                pci\ven_1af4&dev_1042&rev_01
+     dvi:                pci\ven_1af4&dev_1042
+     dvi:                pci\ven_1af4&cc_010000
+     dvi:                pci\ven_1af4&cc_0100
+     dvi:                pci\ven_1af4
+     dvi:                pci\cc_010000
+     dvi:                pci\cc_0100
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01
+     dvi:                InfName      - c:\program files\virtio-win\viostor\viostor.inf
+     dvi:                DevDesc      - Red Hat VirtIO SCSI controller
+     dvi:                Section      - scsi_inst
+     dvi:                Rank         - 0x00ff0000
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 07/09/2025
+     dvi:                Version      - 100.101.104.28500
+     dvi:      {Build Driver List - exit(0x00000000)} 18:34:01.696
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:34:01.696
+     dvi:           Default installer: Enter 18:34:01.698
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e97b-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - Red Hat VirtIO SCSI controller
+     dvi:                          InfFile     - c:\program files\virtio-win\viostor\viostor.inf
+     dvi:                          Section     - scsi_inst
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:34:01.702
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - viostor.inf
+     ndv:           Driver Date    - 07/09/2025
+     ndv:           Driver Version - 100.101.104.28500
+     ndv:      Driver package 'C:\WINDOWS\System32\DriverStore\FileRepository\viostor.inf_amd64_92d16130a01291fb\viostor.inf' is already imported.
+     sto:      {Setup Import Driver Package: c:\program files\virtio-win\viostor\viostor.inf} 18:34:01.706
+     sto:           Driver package already imported as 'oem0.inf'.
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:34:01.714
+     dvi:      Searching for hardware ID(s):
+     dvi:           pci\ven_1af4&dev_1042&subsys_11001af4&rev_01
+     dvi:           pci\ven_1af4&dev_1042&subsys_11001af4
+     dvi:           pci\ven_1af4&dev_1042&cc_010000
+     dvi:           pci\ven_1af4&dev_1042&cc_0100
+     dvi:      Searching for compatible ID(s):
+     dvi:           pci\ven_1af4&dev_1042&rev_01
+     dvi:           pci\ven_1af4&dev_1042
+     dvi:           pci\ven_1af4&cc_010000
+     dvi:           pci\ven_1af4&cc_0100
+     dvi:           pci\ven_1af4
+     dvi:           pci\cc_010000
+     dvi:           pci\cc_0100
+     dvi:      Class GUID of device changed to: {4d36e97b-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01\4&3B63B472&0&0013}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:34:01.992
+     dvi:                {Configure Device - PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01\4&3B63B472&0&0013} 18:34:01.994
+     dvi:                     Device Status: 0x0180400a
+     dvi:                     Config Flags: 0x00000000
+     dvi:                     Parent Device: PCI\VEN_1B36&DEV_000C&SUBSYS_00001B36&REV_00\3&11583659&0&13
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\viostor.inf_amd64_92d16130a01291fb\viostor.inf} 18:34:01.996
+     sto:                          Source Filter  = pci\ven_1af4&dev_1042&subsys_11001af4&rev_01
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e97b-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable BootCritical
+     inf:                          {Configure Driver: Red Hat VirtIO SCSI controller}
+     inf:                               Section Name = scsi_inst
+     inf:                               {Add Service: viostor}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 0
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 1
+     inf:                                    Image Path    = System32\DriverStore\FileRepository\viostor.inf_amd64_92d16130a01291fb\viostor.sys
+     inf:                                    Group         = SCSI miniport
+     inf:                                    Updated service 'viostor'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01
+     inf:                               Compatible Id = PCI\VEN_1AF4&DEV_1042
+     inf:                               {Configure Driver Configuration: scsi_inst}
+     inf:                                    Service Name  = viostor
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:34:02.014
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:34:02.016
+     sto:                          Driver configuration complete.
+     sto:                     {Configure Driver Package: exit(0x00000000)} 18:34:02.016
+     dvi:                     Install Device: Configuring device. 18:34:02.018
+     dvi:                          Configuration: oem0.inf:pci\ven_1af4&dev_1042&subsys_11001af4&rev_01,scsi_inst
+     dvi:                     Install Device: Configuring device completed. 18:34:02.679
+     dvi:                     Device Status: 0x0180400a
+     dvi:                     Install Device: Removing device 'PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01\4&3B63B472&0&0013' and sub-tree. 18:34:02.683
+     dvi:                     Install Device: Removing device sub-tree completed. 18:34:02.863
+!    dvi:                     Query-removal during install of 'PCI\VEN_1AF4&DEV_1042&SUBSYS_11001AF4&REV_01\4&3B63B472&0&0013' was vetoed by 'SCSI\Disk&Ven_Red_Hat&Prod_VirtIO\5&36375fd9&0&000000' (veto type 6: PNP_VetoDevice).
+!    dvi:                     Device required reboot: Query remove failed (install) 0x17: CR_REMOVE_VETOED.
+     dvi:                {Configure Device - exit(0x00000000)} 18:34:02.871
+     dvi:           {Core Device Install - exit(0x00000000)} 18:34:02.873
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:34:02.883
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:34:02.885
+!    ndv: Reboot needed to complete driver update.
+<<<  Section end 2026/11/10 18:34:02.887
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Setup Import Driver Package - C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.inf]
+>>>  Section start 2026/11/10 18:34:06.171
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding CFE24BCA0CA5918D930F70F4C067A689 E Global\MSI0000
+     inf: Provider: Red Hat, Inc.
+     inf: Class GUID: {4d36e968-e325-11ce-bfc1-08002be10318}
+     inf: Driver Version: 11/20/2020,10.0.0.21000
+     inf: Catalog File: qxldod.cat
+     ump: Import flags: 0x00000001
+     pol: {Driver package policy check} 18:34:06.181
+     pol: {Driver package policy check - exit(0x00000000)} 18:34:06.181
+     sto: {Stage Driver Package: C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.inf} 18:34:06.183
+     inf:      Provider       = Red Hat, Inc.
+     inf:      Class GUID     = {4d36e968-e325-11ce-bfc1-08002be10318}
+     inf:      Driver Version = 11/20/2020,10.0.0.21000
+     inf:      Catalog File   = qxldod.cat
+     inf:      Version Flags  = 0x00000001
+     inf:      {Query Configurability: C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.inf} 18:34:06.200
+     inf:           Driver package 'qxldod.inf' is configurable.
+     inf:      {Query Configurability: exit(0x00000000)} 18:34:06.204
+     flq:      {FILE_QUEUE_COMMIT} 18:34:06.206
+     flq:           Copying 'C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.sys' to 'C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.sys'.
+     flq:           Copying 'C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.cat' to 'C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.cat'.
+     flq:           Copying 'C:\Program Files\Red Hat\QXL-WDDM-DOD\qxldod.inf' to 'C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.inf'.
+     flq:      {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:34:06.242
+     sto:      {DRIVERSTORE IMPORT VALIDATE} 18:34:06.244
+     sig:           Driver package catalog is valid.
+     sig:           {_VERIFY_FILE_SIGNATURE} 18:34:06.256
+     sig:                Key      = qxldod.inf
+     sig:                FilePath = C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.inf
+     sig:                Catalog  = C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.cat
+     sig:                Success: File is signed in catalog.
+     sig:           {_VERIFY_FILE_SIGNATURE exit(0x00000000)} 18:34:06.272
+     sto:      {DRIVERSTORE IMPORT VALIDATE: exit(0x00000000)} 18:34:06.274
+     sig:      Catalog File: C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}\qxldod.cat
+     sig:      Signer Score  = 0x0D000005 (WHQL)
+     sig:      Signer Name   = Microsoft Windows Hardware Compatibility Publisher
+     sig:      Submission ID = 30097770_14368454416830020_1152921505692545328
+     sto:      {Core Driver Package Import: qxldod.inf_amd64_6199f9ecf2339133} 18:34:06.284
+     sto:           {DRIVERSTORE IMPORT BEGIN} 18:34:06.284
+     sto:           {DRIVERSTORE IMPORT BEGIN: exit(0x00000000)} 18:34:06.284
+     cpy:           {Copy Directory: C:\WINDOWS\System32\DriverStore\Temp\{93662b95-b29f-da42-9d8d-7daec03d709d}} 18:34:06.286
+     cpy:                Target Path = C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133
+     cpy:           {Copy Directory: exit(0x00000000)} 18:34:06.286
+     idb:           {Register Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf} 18:34:06.290
+     idb:                Created driver package object 'qxldod.inf_amd64_6199f9ecf2339133' in DRIVERS database node.
+     idb:                Created driver INF file object 'oem14.inf' in DRIVERS database node.
+     idb:                Registered driver package 'qxldod.inf_amd64_6199f9ecf2339133' with 'oem14.inf'.
+     idb:           {Register Driver Package: exit(0x00000000)} 18:34:06.294
+     idb:           {Publish Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf} 18:34:06.294
+     idb:                Activating driver package 'qxldod.inf_amd64_6199f9ecf2339133'.
+     cpy:                Published 'qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf' to 'oem14.inf'.
+     idb:                Indexed 2 device IDs for 'qxldod.inf_amd64_6199f9ecf2339133'.
+     sto:                Flushed driver database node 'DRIVERS'. Time = 16 ms
+     sto:                Flushed driver database node 'SYSTEM'. Time = 16 ms
+     idb:           {Publish Driver Package: exit(0x00000000)} 18:34:06.349
+     sto:           {DRIVERSTORE IMPORT END} 18:34:06.351
+     dvi:                Flushed all driver package files to disk. Time = 8 ms
+     sig:                Installed catalog 'qxldod.cat' as 'oem14.cat'.
+     sto:           {DRIVERSTORE IMPORT END: exit(0x00000000)} 18:34:06.367
+     sto:      {Core Driver Package Import: exit(0x00000000)} 18:34:06.367
+     sto: {Stage Driver Package: exit(0x00000000)} 18:34:06.369
+<<<  Section end 2026/11/10 18:34:06.389
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [SetupCopyOEMInf - C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf]
+>>>  Section start 2026/11/10 18:34:06.389
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding CFE24BCA0CA5918D930F70F4C067A689 E Global\MSI0000
+     inf: Copy style: 0x00040000
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem14.inf
+     sig: Installing catalog qxldod.cat as: oem14.CAT
+<<<  Section end 2026/11/10 18:34:06.399
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [Device Install (UpdateDriverForPlugAndPlayDevices) - PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05]
+>>>  Section start 2026/11/10 18:34:06.430
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding CFE24BCA0CA5918D930F70F4C067A689 E Global\MSI0000
+     ndv: INF path: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf
+     ndv: Install flags: 0x00000001
+     ndv: {Update Device Driver - PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08}
+     ndv:      Search options: 0x00000080
+     ndv:      Searching single INF 'C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf'
+     dvi:      {Build Driver List} 18:34:06.434
+     dvi:           Searching for hardware ID(s):
+     dvi:                pci\ven_1b36&dev_0100&subsys_11001af4&rev_05
+     dvi:                pci\ven_1b36&dev_0100&subsys_11001af4
+     dvi:                pci\ven_1b36&dev_0100&cc_030000
+     dvi:                pci\ven_1b36&dev_0100&cc_0300
+     dvi:           Searching for compatible ID(s):
+     dvi:                pci\ven_1b36&dev_0100&rev_05
+     dvi:                pci\ven_1b36&dev_0100
+     dvi:                pci\ven_1b36&cc_030000
+     dvi:                pci\ven_1b36&cc_0300
+     dvi:                pci\ven_1b36
+     dvi:                pci\cc_030000
+     dvi:                pci\cc_0300
+     dvi:           Created Driver Node:
+     dvi:                HardwareID   - PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4
+     dvi:                InfName      - c:\windows\system32\driverstore\filerepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf
+     dvi:                DevDesc      - Red Hat QXL controller
+     dvi:                Section      - QxlDod_Inst
+     dvi:                Rank         - 0x00f90001
+     dvi:                Signer Score - WHQL
+     dvi:                DrvDate      - 11/20/2020
+     dvi:                Version      - 10.0.0.21000
+     dvi:      {Build Driver List - exit(0x00000000)} 18:34:06.444
+     dvi:      {DIF_SELECTBESTCOMPATDRV} 18:34:06.444
+     dvi:           Default installer: Enter 18:34:06.444
+     dvi:                {Select Best Driver}
+     dvi:                     Class GUID of device changed to: {4d36e968-e325-11ce-bfc1-08002be10318}.
+     dvi:                     Selected Driver:
+     dvi:                          Description - Red Hat QXL controller
+     dvi:                          InfFile     - c:\windows\system32\driverstore\filerepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf
+     dvi:                          Section     - QxlDod_Inst
+     dvi:                {Select Best Driver - exit(0x00000000)}
+     dvi:           Default installer: Exit
+     dvi:      {DIF_SELECTBESTCOMPATDRV - exit(0x00000000)} 18:34:06.446
+     ndv:      Force Installing Driver:
+     ndv:           Inf Name       - oem14.inf
+     ndv:           Driver Date    - 11/20/2020
+     ndv:           Driver Version - 10.0.0.21000
+     ndv:      Driver package 'C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf' is already imported.
+     sto:      {Setup Import Driver Package: C:\WINDOWS\INF\oem14.inf} 18:34:06.450
+     sto:           Driver package already imported as 'oem14.inf'.
+     sto:      {Setup Import Driver Package - exit (0x00000000)} 18:34:06.454
+     dvi:      Searching for hardware ID(s):
+     dvi:           pci\ven_1b36&dev_0100&subsys_11001af4&rev_05
+     dvi:           pci\ven_1b36&dev_0100&subsys_11001af4
+     dvi:           pci\ven_1b36&dev_0100&cc_030000
+     dvi:           pci\ven_1b36&dev_0100&cc_0300
+     dvi:      Searching for compatible ID(s):
+     dvi:           pci\ven_1b36&dev_0100&rev_05
+     dvi:           pci\ven_1b36&dev_0100
+     dvi:           pci\ven_1b36&cc_030000
+     dvi:           pci\ven_1b36&cc_0300
+     dvi:           pci\ven_1b36
+     dvi:           pci\cc_030000
+     dvi:           pci\cc_0300
+     dvi:      Class GUID of device changed to: {4d36e968-e325-11ce-bfc1-08002be10318}.
+     ump:      {Plug and Play Service: Device Install for PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08}
+     dvi:           Install flags: 0x00010211
+     dvi:           {Core Device Install} 18:34:06.476
+     dvi:                {Configure Device - PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08} 18:34:06.494
+     dvi:                     Device Status: 0x0180200a
+     dvi:                     Config Flags: 0x00000000
+     dvi:                     Parent Device: ACPI\PNP0A08\0
+     sto:                     {Configure Driver Package: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf} 18:34:06.496
+     sto:                          Source Filter  = pci\ven_1b36&dev_0100&subsys_11001af4
+     inf:                          Config Options = IsolationCompat
+     inf:                          Class GUID     = {4d36e968-e325-11ce-bfc1-08002be10318}
+     inf:                          Class Options  = Configurable
+     inf:                          {Configure Driver: Red Hat QXL controller}
+     inf:                               Section Name = QxlDod_Inst
+     inf:                               {Add Service: QxlDod}
+     inf:                                    Flags         = 0x2
+     inf:                                    Start Type    = 3
+     inf:                                    Service Type  = 1
+     inf:                                    Error Control = 0
+     inf:                                    Image Path    = \SystemRoot\System32\drivers\qxldod.sys
+     inf:                                    Created new service 'QxlDod'.
+     inf:                               {Add Service: exit(0x00000000)}
+     inf:                               Hardware Id  = PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4
+     inf:                               {Configure Driver Configuration: QxlDod_Inst}
+     inf:                                    Service Name  = QxlDod
+     inf:                                    Included INFs = msdv.inf
+     inf:                                    Config Flags  = 0x00000000
+     inf:                               {Configure Driver Configuration: exit(0x00000000)}
+     inf:                          {Configure Driver: exit(0x00000000)}
+     flq:                          {FILE_QUEUE_COMMIT} 18:34:06.516
+     flq:                               Copying 'C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.sys' to 'C:\WINDOWS\System32\drivers\qxldod.sys'.
+     flq:                          {FILE_QUEUE_COMMIT - exit(0x00000000)} 18:34:06.521
+     sto:                          Driver configuration complete.
+     dvi:                          Existing files modified, may need to restart related services.
+     sto:                     {Configure Driver Package: exit(0x00000bc3)} 18:34:06.523
+     dvi:                     Restart required for any devices using this driver.
+     dvi:                     Install Device: Configuring device. 18:34:06.525
+     dvi:                          Configuration: oem14.inf:pci\ven_1b36&dev_0100&subsys_11001af4,QxlDod_Inst
+     dvi:                     Install Device: Configuring device completed. 18:34:06.529
+     dvi:                     Device Status: 0x0180200a
+     dvi:                     {Restarting Devices} 18:34:06.529
+     dvi:                          Query-remove: PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08
+     dvi:                          Start: PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08
+     dvi:                          Restart verified: PCI\VEN_1B36&DEV_0100&SUBSYS_11001AF4&REV_05\3&11583659&0&08
+     dvi:                     {Restarting Devices exit} 18:34:06.878
+     dvi:                {Configure Device - exit(0x00000000)} 18:34:06.899
+     dvi:           {Core Device Install - exit(0x00000000)} 18:34:06.926
+     ump:      {Plug and Play Service: Device Install exit(00000000)}
+     ndv: {Update Device Driver - exit(00000000)}
+     ndv: {Install Related Drivers} 18:34:06.957
+     ndv: {Install Related Drivers: exit(0x00000000)} 18:34:06.958
+<<<  Section end 2026/11/10 18:34:06.960
+<<<  [Exit status: SUCCESS]
+
+
+>>>  [SetupCopyOEMInf - C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf]
+>>>  Section start 2026/11/10 18:34:06.962
+      cmd: C:\Windows\System32\MsiExec.exe -Embedding CFE24BCA0CA5918D930F70F4C067A689 E Global\MSI0000
+     inf: Copy style: 0x00000002
+     inf: Driver Store Path: C:\WINDOWS\System32\DriverStore\FileRepository\qxldod.inf_amd64_6199f9ecf2339133\qxldod.inf
+     inf: Published Inf Path: C:\WINDOWS\INF\oem14.inf
+<<<  Section end 2026/11/10 18:34:06.964
+<<<  [Exit status: SUCCESS]
+
+
+[Device Install (Hardware initiated) - USBSTOR\Disk&Ven_SanDisk&Prod_Ultra_Fit&Rev_1.00\4C530001280424103173&0]
+>>>  Section start 2026/10/18 09:22:15.341
+     dvi: {Build Driver List} 09:22:15.352
+     dvi:      Searching for hardware ID(s):
+     dvi:           usbstor\disksandisk_ultra_fit______1.00
+     dvi:           usbstor\disksandisk_ultra_fit______
+     dvi:           usbstor\disksandisk_
+     dvi:           usbstor\sandisk_ultra_fit______1
+     dvi:           sandisk_ultra_fit______1
+     dvi:           usbstor\gendisk
+     dvi:           gendisk
+     dvi: {Build Driver List - exit(0x00000000)} 09:22:15.378
+     dvi: {Install Device - USBSTOR\Disk&Ven_SanDisk&Prod_Ultra_Fit&Rev_1.00\4C530001280424103173&0} 09:22:15.385
+     dvi:      Device install status: 0x00000000
+<<<  Section end 2026/10/18 09:22:15.420 - SUCCESS

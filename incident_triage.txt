@@ -1,0 +1,25 @@
+=== SOC INCIDENT TRIAGE REPORT ===
+INCIDENT ID: IR-2026-8819-LIN
+HOSTNAME: bastion-relay-01.infra.corp
+CLASSIFICATION: Dormant Ingress Agent / Unauthorized Host Activity
+TIMESTAMP: 2026-11-10T04:18:22Z
+
+SUMMARY:
+During a scheduled integrity sweep on infrastructure bastion hosts, SOC sensors
+alerted on an uncataloged executable located at /usr/local/bin/.sysstatd.
+Telemetry indicates the binary was staged via a compromised administrative service
+account.
+
+OBSERVATIONS:
+1. Static strings analysis of the intercepted ELF binary yielded no plain-text
+   configuration strings or command-and-control endpoints.
+2. The daemon terminates immediately unless supplied with an operational activation key
+   matching the threat actor's staging convention.
+3. Volatile memory forensics recovered remnants of the operational deployment guide:
+   - Key Format: AUTH-XXXX-XXXX-XXXX (19 characters)
+   - Structure: Static prefix "AUTH-" followed by three 4-digit security segments separated by hyphens.
+   - Character set: Segment characters strictly consist of decimal digits [0-9].
+
+TASK:
+Reverse engineer the activation binary (bastion_agent), determine the authorized
+activation key, and extract the operational payload.

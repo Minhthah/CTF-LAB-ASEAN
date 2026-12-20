@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	bare = false
+[remote "origin"]
+	url = git@git.syschronicle.internal:infra/portal.git
+[user]
+	name = Ralph A. Braden
+	email = r.braden@syschronicle.internal
+# NOTE: history scrubbed before public mirror; nothing sensitive here.
